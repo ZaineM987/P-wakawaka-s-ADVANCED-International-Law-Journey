@@ -1,0 +1,2913 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pīwakawaka's Advanced International Law Journey</title>
+    <!-- Tailwind CSS CDN for responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tone.js CDN for synthesised, zero-external-URL sound effects and ambient music -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- Macron-verified Gold Master Typography: Lora (700) for warm headings + Inter for crisp mobile UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Lora:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           GOLD MASTER PĪWAKAWAKA ADVANCED SANCTUARY STYLESHEET (AGES 4-6)
+           - Subject: International Law & Global Digital Governance (Core 50)
+           - Baseline: December 2026 – December 2031 Audited Compendium
+           - Macron-safe Lora 700 + Inter lock (zero synthetic bold clipping)
+           - Unified Pounamu Fern-Mist calming low-glare backdrop (#ecf7f2)
+           - Unrestricted smartphone vertical scrolling (touch-action: pan-y)
+           - Full WCAG 2.1 AA contrast & prefers-reduced-motion coverage
+           ===================================================================== */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #ecf7f2;
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior-y: none;
+            touch-action: pan-y !important;
+        }
+
+        /* Macron-Verified Heading Lock: prevents fallback substitution & top-edge clipping */
+        h1, h2, h3, .serif-heading {
+            font-family: 'Lora', Georgia, serif;
+            font-weight: 700 !important;
+            font-synthesis: none;
+            line-height: 1.25;
+            letter-spacing: -0.015em;
+        }
+
+        /* Subtle Botanical / Sanctuary Grid Pattern */
+        .sanctuary-grid {
+            background-image:
+                radial-gradient(circle at center, rgba(16, 185, 129, 0.14) 2px, transparent 2px),
+                linear-gradient(to right, rgba(5, 150, 105, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(5, 150, 105, 0.06) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: 0;
+        }
+
+        /* Gentle ambient animations */
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1) rotate(-1deg); }
+            50% { transform: translateY(-10px) scale(1.02) rotate(1deg); }
+            100% { transform: translateY(0px) scale(1) rotate(-1deg); }
+        }
+
+        .animate-bounce-fast {
+            animation: bounce-fast 0.55s ease-in-out infinite;
+        }
+        @keyframes bounce-fast {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px) scale(1.05); }
+        }
+
+        .animate-pulse-glow {
+            animation: pulse-glow 2.5s infinite alternate;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 14px rgba(16, 185, 129, 0.28); }
+            100% { box-shadow: 0 0 32px rgba(14, 165, 233, 0.45); }
+        }
+
+        .animate-next-pulse {
+            animation: next-pulse 1.6s ease-in-out infinite;
+        }
+        @keyframes next-pulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 6px 0px #065f46, 0 0 0 0 rgba(16, 185, 129, 0.5); }
+            50% { transform: scale(1.025); box-shadow: 0 6px 0px #065f46, 0 0 0 12px rgba(16, 185, 129, 0); }
+        }
+
+        /* Tactile child-friendly game buttons with pan-y scroll safety */
+        .game-btn {
+            box-shadow: 0 5px 0px rgba(6, 95, 70, 0.18);
+            transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.12s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+            touch-action: pan-y !important;
+        }
+        .game-btn:active:not(:disabled) {
+            transform: translateY(3px) !important;
+            box-shadow: 0 2px 0px rgba(0, 0, 0, 0.15) !important;
+        }
+        .level-locked {
+            filter: grayscale(100%) opacity(0.62);
+            pointer-events: none;
+        }
+
+        /* Gentle shake for wrong-answer cue (never harsh) */
+        .error-shake {
+            animation: shake 0.42s cubic-bezier(.36, .07, .19, .97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(4px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-6px, 0, 0); }
+            40%, 60% { transform: translate3d(6px, 0, 0); }
+        }
+
+        /* Screen slide transitions */
+        .screen-container {
+            transition: transform 0.55s cubic-bezier(0.34, 1.36, 0.64, 1), opacity 0.4s ease-in-out;
+        }
+        .slide-in-right { transform: translateX(0%); opacity: 1; pointer-events: auto; }
+        .slide-out-left { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+        .slide-out-right { transform: translateX(100%); opacity: 0; pointer-events: none; }
+
+        /* Confetti particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            animation: pop 0.95s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+            z-index: 100;
+            font-size: 2rem;
+        }
+        @keyframes pop {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+            100% { transform: translate(var(--tx), var(--ty)) scale(1.45) rotate(var(--rot)); opacity: 0; }
+        }
+
+        /* Mastery-driven progress stars */
+        .star-filled {
+            filter: grayscale(0%) opacity(1) drop-shadow(0 0 5px rgba(245, 158, 11, 0.8));
+            transform: scale(1.12);
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .star-empty {
+            filter: grayscale(100%) opacity(0.35);
+            transform: scale(0.88);
+            transition: all 0.25s;
+        }
+
+        /* Smartphone Scroll System */
+        .scroll-area {
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+            touch-action: pan-y !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+            height: 100%;
+        }
+        .scroll-area * {
+            touch-action: pan-y !important;
+        }
+        .scroll-area::-webkit-scrollbar { width: 8px; }
+        .scroll-area::-webkit-scrollbar-track { background: rgba(16, 185, 129, 0.08); border-radius: 10px; }
+        .scroll-area::-webkit-scrollbar-thumb { background: rgba(5, 150, 105, 0.45); border-radius: 10px; }
+
+        /* Active TTS highlight halo */
+        .tts-active {
+            box-shadow: 0 0 0 5px rgba(14, 165, 233, 0.5) !important;
+            border-color: #0284c7 !important;
+            transform: scale(1.01);
+            transition: all 0.25s ease-in-out;
+        }
+
+        /* Speech bubble pointer */
+        .speech-bubble { position: relative; }
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 15px 15px 0;
+            border-style: solid;
+            border-color: white transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 1;
+        }
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -21px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 20px 20px 0;
+            border-style: solid;
+            border-color: #6ee7b7 transparent transparent transparent;
+            display: block;
+            width: 0;
+            z-index: 0;
+        }
+
+        /* Ambient floating International Law & Global Peace motifs */
+        .ambient-motif {
+            position: absolute;
+            opacity: 0.32;
+            animation: drift linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.06));
+        }
+        @keyframes drift {
+            from { transform: translateX(-18vw) rotate(0deg); }
+            to { transform: translateX(118vw) rotate(360deg); }
+        }
+
+        .sun-glow {
+            position: absolute;
+            top: -12%;
+            left: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(52, 211, 153, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+            border-radius: 50%;
+            animation: pulse-sun 6s infinite alternate;
+            pointer-events: none;
+            z-index: 0;
+        }
+        @keyframes pulse-sun {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.18); }
+        }
+
+        /* WCAG 2.1 AA Sensory Accessibility: Complete Reduced Motion Coverage */
+        @media (prefers-reduced-motion: reduce) {
+            .animate-float,
+            .animate-bounce,
+            .animate-bounce-fast,
+            .animate-pulse-glow,
+            .animate-next-pulse,
+            .ambient-motif,
+            .sun-glow,
+            .error-shake {
+                animation: none !important;
+            }
+            .screen-container,
+            .game-btn,
+            .star-filled,
+            .star-empty {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         AMBIENT INTERNATIONAL LAW & GLOBAL PEACE SANCTUARY BACKGROUND
+         ===================================================================== -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden sanctuary-grid" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="ambient-motif" style="top: 12%; animation-duration: 54s; font-size: 3.1rem;">🌍</div>
+        <div class="ambient-motif" style="top: 34%; animation-duration: 68s; animation-delay: -22s; font-size: 3.0rem;">⚖️</div>
+        <div class="ambient-motif" style="top: 56%; animation-duration: 60s; animation-delay: -11s; font-size: 3.2rem;">🕊️</div>
+        <div class="ambient-motif" style="top: 76%; animation-duration: 74s; animation-delay: -34s; font-size: 3.0rem;">📜</div>
+        <div class="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-emerald-100/75 to-transparent opacity-80"></div>
+    </div>
+
+    <!-- =====================================================================
+         10/10 ENDEMIC & NATIVE AOTEAROA NEW ZEALAND WILDLIFE SVG TEMPLATES
+         ===================================================================== -->
+    <!-- 1. Pīwakawaka (Fantail) - Flagship Host (Hub, Level 1 & Grand Finale) -->
+    <template id="svg-piwakawaka">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Pīwakawaka the fantail bird">
+            <path d="M44,56 C18,38 8,58 14,79 C29,69 44,74 54,64 Z" fill="#9E7B56"/>
+            <path d="M14,79 C24,84 44,83 54,73" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M18,69 C28,72 41,72 51,66" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <path d="M40,56 C40,40 50,30 65,30 C76,30 81,40 76,55 C71,70 50,75 40,56 Z" fill="#8B5A2B"/>
+            <path d="M58,32 C70,32 76,42 71,52 L54,48 Z" fill="#3D2B1F"/>
+            <path d="M62,36 Q68,35 71,38" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="56" cy="54" rx="14" ry="10" fill="#F2D7B6"/>
+            <path d="M76,44 L87,42 L78,49 Z" fill="#262626"/>
+            <circle cx="67" cy="40" r="3.2" fill="#111"/>
+            <circle cx="68" cy="39" r="1.1" fill="#FFF"/>
+            <path d="M51,70 L46,85 M57,70 L58,85" stroke="#262626" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 2. Kekeno (NZ Fur Seal) - Level 2 -->
+    <template id="svg-kekeno">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kekeno the New Zealand fur seal">
+            <path d="M10,84 C30,94 70,94 80,69 C90,40 75,20 60,25 C50,28 45,45 35,55 C20,70 10,70 10,84 Z" fill="#4A4441"/>
+            <path d="M40,70 C50,85 70,80 60,65 Z" fill="#2F2B29"/>
+            <circle cx="66" cy="35" r="3.2" fill="#000"/>
+            <circle cx="67" cy="34" r="1" fill="#FFF"/>
+            <circle cx="80" cy="32" r="3.8" fill="#1A1A1A"/>
+            <path d="M82,35 L95,39 M82,38 L93,45" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 3. Kiwi - Level 3 -->
+    <template id="svg-kiwi">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kiwi bird">
+            <path d="M42,75 L42,90 M36,90 L48,90 M60,75 L60,90 M54,90 L66,90" stroke="#D97736" stroke-width="4" stroke-linecap="round"/>
+            <ellipse cx="52" cy="56" rx="34" ry="25" fill="#634535"/>
+            <circle cx="27" cy="45" r="15" fill="#634535"/>
+            <path d="M14,49 Q6,64 3,80" stroke="#E8C39E" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="22" cy="42" r="2.8" fill="#000"/>
+            <circle cx="23" cy="41" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 4. Kererū (NZ Wood Pigeon - Endemic) - Level 4 -->
+    <template id="svg-kereru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kererū the New Zealand wood pigeon">
+            <path d="M22,68 L6,86 L24,84 L36,72 Z" fill="#1E3A5F"/>
+            <ellipse cx="50" cy="58" rx="30" ry="26" fill="#0F766E"/>
+            <path d="M36,46 C48,48 64,54 68,74 C56,84 36,82 28,68 C28,58 31,50 36,46 Z" fill="#FFFFFF"/>
+            <path d="M38,44 C52,40 70,48 72,64 C60,64 46,56 38,44 Z" fill="#6D28D9" opacity="0.85"/>
+            <circle cx="68" cy="32" r="15" fill="#047857"/>
+            <path d="M81,29 L95,33 L80,38 Z" fill="#DC2626"/>
+            <path d="M81,29 L88,31 L81,34 Z" fill="#F59E0B"/>
+            <circle cx="71" cy="29" r="3.6" fill="#DC2626"/>
+            <circle cx="71" cy="29" r="2" fill="#111"/>
+            <circle cx="72" cy="28" r="0.8" fill="#FFF"/>
+            <path d="M44,82 L42,93 M56,82 L58,93" stroke="#DC2626" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 5. Kea (Alpine Parrot) - Level 5 -->
+    <template id="svg-kea">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kea the alpine parrot">
+            <path d="M40,80 L40,91 M55,80 L55,91" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+            <path d="M20,60 L6,85 L26,75 Z" fill="#4D5E3C"/>
+            <ellipse cx="45" cy="56" rx="25" ry="29" fill="#5E6B45"/>
+            <path d="M40,55 C55,55 60,70 45,75 Z" fill="#EA580C"/>
+            <circle cx="60" cy="35" r="18" fill="#5E6B45"/>
+            <path d="M75,30 C90,30 90,50 80,55 C85,45 80,40 75,40 Z" fill="#3F3F46"/>
+            <circle cx="65" cy="32" r="2.8" fill="#000"/>
+            <circle cx="66" cy="31" r="0.9" fill="#FFF"/>
+        </svg>
+    </template>
+
+    <!-- 6. Whio (Blue Duck) - Level 6 -->
+    <template id="svg-whio">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Whio the blue duck">
+            <ellipse cx="48" cy="61" rx="34" ry="24" fill="#475569"/>
+            <circle cx="74" cy="40" r="15" fill="#475569"/>
+            <path d="M68,55 Q78,80 40,84 Z" fill="#9A3412" opacity="0.85"/>
+            <path d="M85,36 Q98,40 88,45 Z" fill="#FDE68A"/>
+            <circle cx="77" cy="36" r="3" fill="#FACC15"/>
+            <circle cx="77" cy="36" r="1.6" fill="#000"/>
+        </svg>
+    </template>
+
+    <!-- 7. Tūī - Level 7 -->
+    <template id="svg-tui">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Tūī bird">
+            <path d="M28,80 Q50,90 66,70 Q76,40 60,30 Q40,30 28,52 Z" fill="#0F172A"/>
+            <path d="M32,56 Q48,46 62,64 Q46,72 32,56 Z" fill="#0F766E" opacity="0.65"/>
+            <circle cx="57" cy="57" r="6.5" fill="#FFFFFF"/>
+            <circle cx="63" cy="60" r="4.5" fill="#FFFFFF"/>
+            <circle cx="65" cy="36" r="2.6" fill="#000"/>
+            <circle cx="66" cy="35" r="0.9" fill="#FFF"/>
+            <path d="M68,32 Q87,35 69,41 Z" fill="#1E293B"/>
+        </svg>
+    </template>
+
+    <!-- 8. Ruru (Morepork Owl) - Level 8 -->
+    <template id="svg-ruru">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Ruru the morepork owl">
+            <ellipse cx="50" cy="66" rx="30" ry="25" fill="#5C4033"/>
+            <circle cx="50" cy="36" r="22" fill="#4A3020"/>
+            <circle cx="40" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="60" cy="36" r="8.5" fill="#FACC15"/>
+            <circle cx="40" cy="36" r="3.5" fill="#111"/>
+            <circle cx="60" cy="36" r="3.5" fill="#111"/>
+            <circle cx="41" cy="35" r="1.2" fill="#FFF"/>
+            <circle cx="61" cy="35" r="1.2" fill="#FFF"/>
+            <path d="M45,45 L55,45 L50,55 Z" fill="#1F2937"/>
+        </svg>
+    </template>
+
+    <!-- 9. Takahē - Level 9 -->
+    <template id="svg-takahe">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Takahē bird">
+            <ellipse cx="45" cy="60" rx="34" ry="29" fill="#1D4ED8"/>
+            <path d="M26,46 C44,38 66,44 72,62 C56,64 34,62 26,46 Z" fill="#0D9488"/>
+            <ellipse cx="70" cy="40" rx="15" ry="18" fill="#1E3A8A"/>
+            <path d="M80,29 Q97,44 80,55 Z" fill="#DC2626"/>
+            <circle cx="75" cy="35" r="2.8" fill="#000"/>
+            <circle cx="76" cy="34" r="0.9" fill="#FFF"/>
+            <path d="M35,80 L35,94 M55,80 L55,94" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- 10. Kākāpō - Level 10 -->
+    <template id="svg-kakapo">
+        <svg viewBox="0 0 100 100" class="w-24 h-24 sm:w-36 sm:h-36 drop-shadow-xl" role="img" aria-label="Kākāpō the night parrot">
+            <ellipse cx="50" cy="56" rx="35" ry="38" fill="#4D7C0F"/>
+            <circle cx="50" cy="35" r="21" fill="#65A30D"/>
+            <ellipse cx="50" cy="38" rx="16" ry="13" fill="#BEF264" opacity="0.5"/>
+            <path d="M44,40 L56,40 L50,52 Z" fill="#D6D3D1"/>
+            <circle cx="42" cy="33" r="3" fill="#111"/>
+            <circle cx="58" cy="33" r="3" fill="#111"/>
+            <circle cx="43" cy="32" r="1" fill="#FFF"/>
+            <circle cx="59" cy="32" r="1" fill="#FFF"/>
+            <path d="M16,56 Q6,70 16,84" stroke="#365314" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <!-- =====================================================================
+         320px-HARDENED 5-CONTROL TOP-RIGHT BAR (<= 172px at 320px width)
+         ===================================================================== -->
+    <div id="top-controls-bar" class="absolute top-2 sm:top-4 right-2 sm:right-4 z-[60] flex gap-1 sm:gap-2.5 pointer-events-auto items-center max-w-[172px] min-[375px]:max-w-none justify-end">
+        <button id="btn-educator" type="button" class="game-btn bg-amber-600 hover:bg-amber-500 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Educator Notes & Voice Settings" aria-label="Educator Notes and Voice Settings">🎓</button>
+        <button id="btn-sfx" type="button" aria-pressed="true" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Sound Effects: ON" aria-label="Toggle Sound Effects">🔔</button>
+        <button id="btn-music" type="button" aria-pressed="false" class="game-btn bg-slate-500 hover:bg-teal-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Background Music: OFF" aria-label="Toggle Background Music">🎵</button>
+        <button id="btn-speed" type="button" data-silent-click="true" class="game-btn bg-teal-700 hover:bg-teal-600 text-white rounded-full h-[30px] min-w-[34px] min-[375px]:h-9 min-[375px]:min-w-[40px] px-1.5 sm:px-3.5 sm:h-12 flex items-center justify-center gap-1 text-sm min-[375px]:text-lg sm:text-xl font-extrabold border-2 sm:border-4 border-white shadow-md shrink-0" title="Voice Speed: Storytime Slow (Tap to change)" aria-label="Change Voice Speed">
+            <span id="speed-icon">🐢</span>
+            <span id="speed-label" class="hidden sm:inline text-xs sm:text-sm tracking-tight">Slow</span>
+        </button>
+        <button id="btn-speech" type="button" data-silent-click="true" class="game-btn bg-sky-700 hover:bg-sky-600 text-white rounded-full w-[30px] h-[30px] min-[375px]:w-9 min-[375px]:h-9 sm:w-12 sm:h-12 flex items-center justify-center text-sm min-[375px]:text-lg sm:text-2xl border-2 sm:border-4 border-white shadow-md shrink-0" title="Read Aloud (Tap to play or stop)" aria-label="Read Aloud">🔊</button>
+    </div>
+
+    <!-- =====================================================================
+         MAIN HUB SCREEN (UNIFIED SCROLL AREA FOR 320x568 SHORT-SCREEN COMFORT)
+         ===================================================================== -->
+    <div id="screen-hub" aria-hidden="false" class="screen-container slide-in-right absolute inset-0 flex flex-col items-center pt-14 sm:pt-20 z-20 pointer-events-none">
+        <div id="hub-scroll-area" class="w-full flex-1 min-h-0 overflow-y-auto scroll-area pointer-events-auto px-3 sm:px-4 pb-[25svh] sm:pb-16">
+            <div class="w-full max-w-5xl mx-auto flex flex-col items-center">
+                <!-- Hub Header Banner with Flagship Pīwakawaka -->
+                <div id="hub-banner" tabindex="-1" class="bg-white/95 p-4 sm:p-6 rounded-3xl shadow-xl border-4 border-emerald-300 mb-4 sm:mb-6 text-center max-w-3xl z-10 shrink-0 relative overflow-hidden w-full transition-all duration-300 focus:outline-none">
+                    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-500 via-teal-400 to-sky-500"></div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 mt-1">
+                        <div id="hub-mascot" class="animate-float shrink-0 w-16 h-16 sm:w-24 sm:h-24 flex items-center justify-center"></div>
+                        <div class="text-center sm:text-left">
+                            <div id="hub-mode-tag" class="inline-block bg-emerald-50 border border-emerald-200 text-emerald-900 text-[11px] sm:text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                                🌍 Core 50 • Ages 4–6 International Law (2026–2031)
+                            </div>
+                            <!-- Macron-safe pt-1.5 pb-0.5 padding on gradient h1 -->
+                            <h1 class="text-xl sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-sky-800 pt-1.5 pb-0.5 serif-heading">Pīwakawaka's Advanced International Law Journey</h1>
+                        </div>
+                    </div>
+                    <p class="text-emerald-950 text-sm sm:text-xl font-bold mt-2" id="hub-instruction">Kia ora! Let's fly across our big, shared world and discover how countries keep promises, protect people, share oceans, and build kind technology together!</p>
+                    <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+                        <span id="hub-mastery-pill" class="inline-flex items-center gap-1.5 bg-amber-50 border-2 border-amber-200 text-amber-900 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">⭐ 0 / 50 Concepts Mastered</span>
+                        <!-- Shown only during non-polluting QA Preview Mode -->
+                        <span id="hub-qa-banner" class="hidden inline-flex items-center gap-1.5 bg-amber-100 border-2 border-amber-400 text-amber-950 text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full">🔍 QA Preview — Progress Not Saved</span>
+                    </div>
+                </div>
+
+                <!-- Level Map Grid (10 Levels = 50 Audited Concepts across Series I–V) -->
+                <div id="map-nodes" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5 relative z-10 w-full"></div>
+
+                <!-- Educator & QA Testing Bar (WCAG AA >= 4.5:1 button contrast) -->
+                <div class="mt-6 w-full bg-white/90 border-2 border-emerald-200 rounded-3xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md">
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 text-center sm:text-left">
+                        <span class="text-emerald-900 font-extrabold">Kaiako &amp; QA Controls:</span> Preview all 10 levels without altering saved learner stars, or reset progress cleanly.
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        <button id="btn-qa-unlock" type="button" aria-pressed="false" class="game-btn bg-indigo-700 hover:bg-indigo-600 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔓 QA: Unlock All (OFF)</button>
+                        <button id="btn-reset-progress" type="button" class="game-btn bg-rose-600 hover:bg-rose-500 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-full border-2 border-white shadow">🔄 Reset Progress</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL PLAY SCREEN (320px-SAFE LEFT HEADER + 45svh SCROLL CUSHION)
+         ===================================================================== -->
+    <div id="screen-level" aria-hidden="true" inert class="screen-container slide-out-right absolute inset-0 flex flex-col z-10 pt-20 sm:pt-20 pointer-events-none">
+
+        <!-- Top-Left Navigation & Mastery Stars (capped at max-w-[40%] for >= 36px gap at 320px) -->
+        <div class="absolute top-2 sm:top-4 left-2 sm:left-4 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-3 pointer-events-auto max-w-[40%] sm:max-w-[46%]">
+            <button id="btn-back" type="button" class="game-btn bg-rose-600 hover:bg-rose-500 text-white rounded-full px-2.5 py-1 sm:px-6 sm:py-2.5 font-extrabold text-xs sm:text-xl border-2 sm:border-4 border-white whitespace-nowrap shadow-md">⬅️ Map</button>
+            <div id="level-progress" class="bg-white/95 rounded-full px-2 sm:px-4 py-1 sm:py-2 flex items-center gap-0.5 sm:gap-1.5 shadow-md border-2 border-emerald-300 flex-nowrap" aria-label="Level mastery stars"></div>
+        </div>
+
+        <!-- Scrollable Play Area -->
+        <div class="relative flex-1 min-h-0 flex flex-col items-center justify-start px-3 pt-2 sm:px-8 sm:pt-4 overflow-y-auto scroll-area z-10 w-full pointer-events-auto" id="level-playarea">
+            <div class="flex flex-col items-center justify-center w-full relative shrink-0 max-w-4xl mx-auto">
+
+                <!-- Non-polluting QA Preview indicator on Level Screen -->
+                <div id="level-qa-banner" class="hidden bg-amber-100 border-2 border-amber-400 text-amber-950 text-[11px] sm:text-xs font-extrabold px-3 py-0.5 rounded-full mb-2 shadow-sm text-center">
+                    🔍 QA Preview Mode — Test answers will not overwrite saved progress
+                </div>
+
+                <!-- Concept Visibility Badge for Parents & Kaiako -->
+                <div id="concept-badge" class="bg-emerald-100/95 border-2 border-emerald-300 text-emerald-950 text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full mb-2.5 shadow-sm text-center max-w-full"></div>
+
+                <!-- Speech Bubble Prompt (Single-bound toggleSpeak listener + keyboard focus anchor) -->
+                <div id="instruction-box" data-silent-click="true" role="button" tabindex="0" class="speech-bubble bg-white p-4 sm:p-8 rounded-3xl shadow-xl border-4 sm:border-[6px] border-emerald-200 text-center w-full mb-5 sm:mb-7 transition-all duration-300 z-20 cursor-pointer focus:outline-none focus:ring-4 focus:ring-sky-400" title="Tap to listen or stop">
+                    <p id="level-instruction" class="text-lg sm:text-3xl text-slate-800 leading-snug serif-heading"></p>
+                    <p class="text-[11px] sm:text-xs font-bold text-sky-800 mt-1.5">🔊 Tap bubble to listen or pause</p>
+                </div>
+
+                <!-- Native Wildlife Host + Visual Emoji Circle side-by-side on mobile -->
+                <div class="flex items-center justify-center gap-4 sm:gap-8 mb-4 sm:mb-6 z-10">
+                    <div id="level-character" class="transform origin-bottom filter drop-shadow-xl"></div>
+                    <div id="level-visual" class="bg-white/95 p-3 sm:p-6 rounded-full shadow-lg border-4 border-emerald-100 flex items-center justify-center w-20 h-20 sm:w-28 sm:h-28 text-5xl sm:text-7xl animate-pulse-glow" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <!-- Interactive Mobile Scroll Cue -->
+            <button id="btn-scroll-cue" type="button" class="bg-emerald-100/95 hover:bg-emerald-200 text-emerald-950 text-xs sm:text-sm font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full border border-emerald-300 mb-3 flex items-center gap-1.5 shrink-0 shadow-sm cursor-pointer">
+                <span>↕️</span> Swipe or tap to see all 3 choices
+            </button>
+
+            <!-- Inline Gentle Retry Hint Banner (shown on wrong tap) -->
+            <div id="feedback-hint-banner" role="status" aria-live="polite" class="hidden w-full max-w-3xl mb-3 bg-amber-50 border-4 border-amber-300 text-amber-950 rounded-3xl px-4 py-3 sm:px-6 sm:py-4 text-center shadow-md shrink-0">
+                <p id="feedback-hint-text" class="text-sm sm:text-xl font-extrabold"></p>
+            </div>
+
+            <!-- 3 Shuffled Tactile Pastel Answer Cards -->
+            <div id="level-options" class="flex flex-col w-full max-w-3xl gap-3 sm:gap-4 shrink-0 px-0.5 sm:px-2"></div>
+
+            <!-- Inline Celebration Banner + Big Tactile "Next Discovery!" Button (silent-click protected) -->
+            <div id="celebration-panel" role="status" aria-live="polite" class="hidden w-full max-w-3xl mt-4 bg-emerald-50 border-4 border-emerald-400 rounded-3xl p-4 sm:p-6 text-center shadow-xl shrink-0">
+                <div class="text-3xl sm:text-4xl mb-1" aria-hidden="true">🎉⭐🌍</div>
+                <p id="celebration-msg" class="text-base sm:text-2xl font-extrabold text-emerald-950 mb-4 leading-snug"></p>
+                <button id="btn-next-question" type="button" data-silent-click="true" class="game-btn animate-next-pulse bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-3xl py-3.5 sm:py-5 px-8 rounded-full border-4 border-white w-full sm:w-auto sm:min-w-[280px] shadow-xl">
+                    Next Discovery! ➡️
+                </button>
+            </div>
+
+            <!-- Mandatory h-[45svh] Smartphone Bottom Scroll Cushion -->
+            <div class="w-full h-[45svh] shrink-0 pointer-events-none" aria-hidden="true"></div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         LEVEL COMPLETE SUCCESS MODAL (Accessible ARIA Dialog)
+         ===================================================================== -->
+    <div id="modal-success" role="dialog" aria-modal="true" aria-labelledby="success-title" class="fixed inset-0 bg-slate-900/60 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-400 text-center max-w-md w-full transform transition-transform scale-95" id="success-box">
+            <div class="text-7xl mb-4 motion-safe:animate-bounce" aria-hidden="true">🕊️</div>
+            <h2 class="text-3xl sm:text-4xl text-emerald-800 mb-3 serif-heading" id="success-title">Ka pai! World Peacemaker!</h2>
+            <p class="text-lg sm:text-2xl font-bold text-slate-700 mb-6" id="success-msg">You unlocked the next International Law adventure!</p>
+            <button id="btn-next-level" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-lg">Back to Adventure Map 🗺️</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         GRAND FINALE MODAL (Features Flagship Pīwakawaka)
+         ===================================================================== -->
+    <div id="modal-finale" role="dialog" aria-modal="true" aria-labelledby="finale-title" class="fixed inset-0 bg-slate-900/75 flex items-center justify-center z-[70] hidden backdrop-blur-md pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-8 border-emerald-500 text-center max-w-lg w-full transform transition-transform scale-95 relative overflow-hidden" id="finale-box">
+            <div class="absolute inset-0 sanctuary-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+            <div id="finale-mascot" class="mx-auto mb-2 flex justify-center motion-safe:animate-bounce relative z-10"></div>
+            <div class="text-5xl mb-3 relative z-10" aria-hidden="true">🌍⚖️🕊️👑</div>
+            <!-- Macron-safe pt-1.5 pb-0.5 on gradient h2 -->
+            <h2 id="finale-title" class="text-3xl sm:text-5xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 to-sky-800 pt-1.5 pb-0.5 mb-3 relative z-10 serif-heading">Tino Pai Rawa Atu!</h2>
+            <p id="finale-msg" class="text-base sm:text-xl font-bold text-slate-700 mb-6 relative z-10">You mastered all 50 Core Concepts of International Law! You are a kind, curious guardian of peace, fairness, oceans, and future-safe technology!</p>
+            <button id="btn-finale-map" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl sm:text-2xl py-4 px-8 rounded-full border-4 border-white w-full shadow-xl relative z-10">Celebrate on the Map! 🎉</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         EDUCATOR NOTES, ACADEMIC CITATIONS, COVERAGE MATRIX & VOICE SELECTOR
+         ===================================================================== -->
+    <div id="modal-educator" role="dialog" aria-modal="true" aria-labelledby="educator-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[80] hidden backdrop-blur-md pointer-events-auto p-3 sm:p-6">
+        <div class="bg-white p-5 sm:p-8 rounded-3xl shadow-2xl border-4 sm:border-8 border-emerald-500 max-w-3xl w-full transform transition-transform scale-95 max-h-[90vh] overflow-y-auto scroll-area" id="educator-box">
+            <h2 id="educator-title" class="text-2xl sm:text-3xl text-emerald-900 mb-4 text-center serif-heading">Educator Notes: International Law Core 50 (Ages 4–6)</h2>
+
+            <!-- Respectful Single-Voice Audio Selector & Test Tool -->
+            <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-4 mb-5">
+                <h3 class="text-lg sm:text-xl text-sky-900 mb-2 serif-heading">🔊 Storytime Voice Selector</h3>
+                <p class="text-xs sm:text-sm font-semibold text-slate-700 mb-3">
+                    Automatically prefers warm female English voices (NZ → AU → GB → US) at a child-centric Storytime Slow cadence (0.76× with 420 ms pauses). Authentic macronised Te Reo Māori and global legal acronyms (such as UN, ICJ, WTO, WHO, AI, and PQC) appear cleanly on screen and are spoken naturally in one continuous voice.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                    <select id="voice-selector" aria-label="Choose Read Aloud Voice" class="flex-1 rounded-xl border-2 border-sky-300 bg-white px-3 py-2.5 text-sm font-bold text-slate-800 focus:outline-none focus:border-sky-600"></select>
+                    <button id="btn-test-voice" type="button" data-silent-click="true" class="game-btn bg-sky-700 hover:bg-sky-600 text-white font-extrabold text-sm px-4 py-2.5 rounded-xl border-2 border-white shrink-0">🔊 Test Read-Aloud</button>
+                </div>
+            </div>
+
+            <!-- Academic Grounding & Dec 2026–2031 International Law Authorities Block -->
+            <div class="text-slate-800 space-y-4 mb-5 text-sm sm:text-base font-medium leading-relaxed">
+                <p>
+                    This Gold Master application translates the <strong>50 Most Important Concepts of International Law (December 2026 – December 2031)</strong> into joyful, fear-free everyday metaphors for Ages 4–6 across four progressive tiers (<em>The Seed</em>, <em>The Sprout</em>, <em>The Stem</em>, and <em>The Bloom</em>) and five canonical thematic series—connecting foundational treaties and peace rules with modern digital governance, climate justice, high-seas protection, and Indigenous Data Sovereignty.
+                </p>
+
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 space-y-2">
+                    <h3 class="text-base sm:text-lg text-emerald-950 serif-heading">Pedagogical &amp; Academic Foundations</h3>
+                    <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
+                        <li><strong>Sweller's Cognitive Load Theory (Sweller, 1988; Sweller, van Merriënboer &amp; Paas, 1998, 2019):</strong> Applies the <em>Modality Effect</em> (paired Storytime read-aloud audio + 50 unique visual icons), <em>Metaphor-Based Intrinsic Load Reduction</em> (translating treaties, sovereign clouds, BBNJ marine protection, post-quantum locks, C2PA labels, and ICJ climate care into concrete, fear-free neighbourhood imagery), and <em>Zero-Clutter Extraneous Load Control</em>.</li>
+                        <li><strong>Aotearoa New Zealand Curriculum Alignment:</strong> Grounded in <em>Te Whāriki</em> (Early Childhood Curriculum — Belonging, Contribution &amp; Exploration) and <em>Te Mātaiaho</em> / NZC Phase 1 (Years 0–1), woven with <em>Manaakitanga</em> (warm kindness and emotional safety), <em>Kaitiakitanga</em> (guardianship of oceans, climate, and sky), <em>Te Tiriti o Waitangi</em>, and <em>Te Mana Raraunga</em> (Māori Data Sovereignty).</li>
+                        <li><strong>Tier 1 &amp; Tier 2 International Authorities Cross-Referenced (Dec 2026 – Dec 2031):</strong> Audited against <em>ICJ</em> (including the July 2025 Climate Advisory Opinion endorsed May 2026), <em>UN</em> organs &amp; specialised agencies (<em>WHO</em> Pandemic Agreement, <em>ILO</em>, <em>UNFCCC</em>, <em>UNEP</em>, <em>WMO</em>, <em>ITU</em>, <em>UN CRPD</em>, <em>WIPO</em>, <em>IMO</em>, <em>IAEA</em>, <em>UNESCO</em>), <em>BBNJ High Seas Treaty</em> (in force Jan 2026), <em>WTO</em> &amp; <em>DEPA</em> digital trade, <em>OECD</em> Pillar Two (Jan 2026 Side-by-Side Package), <em>World Bank</em> DPI, <em>WEF</em>, <em>ISO/IEC 42001</em>, <em>NIST</em> PQC (Oct 2026), <em>C2PA</em>, <em>EU AI Act</em> (2026 Digital Omnibus), <em>NZ Privacy Amendment Act 2025</em> (IPP 3A May 2026), <em>CARE Principles</em>, and Aotearoa research hubs (<em>NZCIEL</em> Victoria University of Wellington, <em>NZCEL</em> University of Auckland, University of Otago).</li>
+                    </ul>
+                </div>
+
+                <!-- Scientific Restraint & Temporal Accuracy Box -->
+                <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-4 space-y-1.5 text-xs sm:text-sm">
+                    <h3 class="text-base sm:text-lg text-indigo-950 serif-heading">December 2026 Temporal Precision &amp; Scientific Restraint</h3>
+                    <p>Every concept reflects real, verified December 2026 – December 2031 legal and engineering realities while excluding unproven IT hype: human judges and reviewers remain accountable over AI tools (no AI legal personhood), Post-Quantum Cryptography (#46) focuses on proactive 2027–2031 "future-lock" migration rather than panic, and distributed ledgers (#38, #49) remain subordinate to real-world courts and fair conflict-of-laws rules.</p>
+                </div>
+
+                <!-- Verified Domain Coverage Matrix (Exact Totals: 10+10+10+10+10 = 50) -->
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-4">
+                    <h3 class="text-base sm:text-lg text-slate-900 mb-2 serif-heading">Verified Domain Coverage Matrix (5 Series × 10 = 50 Concepts, 0 Overlap)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-slate-700">
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Series I • Foundations, Sovereignty &amp; Sources (#1–10): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Series II • Peace, Security, Oceans &amp; Space (#11–20): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Series III • Human Rights, Health &amp; Indigenous Data (#21–30): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200">Series IV • Trade, IP, Tax, Banking &amp; Fair Markets (#31–40): <span class="text-emerald-800">10</span></div>
+                        <div class="bg-white p-2.5 rounded-xl border border-slate-200 sm:col-span-2">Series V • Climate, High Seas, AI, PQC &amp; Dispute Resolution (#41–50): <span class="text-emerald-800">10</span></div>
+                    </div>
+                </div>
+
+                <!-- Technical, Privacy & Offline Kura Disclosure -->
+                <div class="bg-amber-50/80 border-2 border-amber-200 rounded-2xl p-3.5 text-xs font-semibold text-slate-700">
+                    <strong class="text-amber-950">Privacy &amp; Kura Deployment Note:</strong> Zero personal information (PII), accounts, or tracking cookies are collected; mastery stars are saved locally on this device only. Styling, fonts, and synthesised audio load via live HTTPS CDNs (Tailwind CSS, Google Fonts <em>Lora</em>/<em>Inter</em>, Tone.js); an active internet connection is required on first load unless cached by the kura browser.
+                </div>
+            </div>
+
+            <button id="btn-close-educator" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xl py-3.5 px-8 rounded-full border-4 border-white w-full text-center shadow-lg">Ka pai! Close Notes</button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         CUSTOM INLINE RESET CONFIRMATION MODAL (Zero confirm() / alert())
+         ===================================================================== -->
+    <div id="modal-reset-confirm" role="dialog" aria-modal="true" aria-labelledby="reset-title" class="fixed inset-0 bg-slate-900/65 flex items-center justify-center z-[90] hidden backdrop-blur-sm pointer-events-auto p-4">
+        <div class="bg-white p-6 sm:p-8 rounded-3xl shadow-2xl border-[6px] border-rose-300 text-center max-w-sm w-full">
+            <div class="text-5xl mb-3" aria-hidden="true">🔄</div>
+            <h2 id="reset-title" class="text-2xl text-slate-900 mb-2 serif-heading">Start Fresh?</h2>
+            <p class="text-sm sm:text-base font-semibold text-slate-600 mb-6">This will reset all earned stars and lock levels back to Level 1 so a new child can begin from the start.</p>
+            <div class="flex gap-3">
+                <button id="btn-cancel-reset" type="button" class="game-btn flex-1 bg-slate-200 hover:bg-slate-300 text-slate-900 font-extrabold py-3 rounded-full border-2 border-white">Cancel</button>
+                <button id="btn-confirm-reset" type="button" class="game-btn flex-1 bg-rose-600 hover:bg-rose-500 text-white font-extrabold py-3 rounded-full border-2 border-white">Yes, Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           1. SAFE TIMER MANAGER (Zero Orphaned Timers Across Screen Switches)
+           ===================================================================== */
+        const TimerManager = {
+            activeTimers: new Set(),
+            schedule(callback, delayMs) {
+                const id = window.setTimeout(() => {
+                    this.activeTimers.delete(id);
+                    try { callback(); } catch (err) { console.error('Safe timer callback error:', err); }
+                }, delayMs);
+                this.activeTimers.add(id);
+                return id;
+            },
+            clearAll() {
+                this.activeTimers.forEach(id => window.clearTimeout(id));
+                this.activeTimers.clear();
+            }
+        };
+
+        /* =====================================================================
+           2. UNBIASED FISHER-YATES ARRAY SHUFFLE (True Uniform Randomness)
+           ===================================================================== */
+        function shuffleArray(items) {
+            const arr = items.slice();
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const tmp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = tmp;
+            }
+            return arr;
+        }
+
+        /* =====================================================================
+           3. WCAG 2.1 AA MODAL MANAGER (Strict Focus Trap via Background inert
+              + Initial Focus on Open + Focus Restoration to Opener on Close)
+           ===================================================================== */
+        const ModalManager = {
+            lastFocusedEl: null,
+
+            setBackgroundInert(isInert) {
+                const topBar = document.getElementById('top-controls-bar');
+                const hubEl = document.getElementById('screen-hub');
+                const levelEl = document.getElementById('screen-level');
+                if (topBar) {
+                    topBar.inert = isInert;
+                    topBar.setAttribute('aria-hidden', String(isInert));
+                }
+                if (isInert) {
+                    if (hubEl) {
+                        hubEl.inert = true;
+                        hubEl.setAttribute('aria-hidden', 'true');
+                    }
+                    if (levelEl) {
+                        levelEl.inert = true;
+                        levelEl.setAttribute('aria-hidden', 'true');
+                    }
+                } else {
+                    setActiveScreen(GameState.currentScreen);
+                }
+            },
+
+            open(modalId, boxId, focusBtnId) {
+                this.lastFocusedEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                const modal = document.getElementById(modalId);
+                const box = boxId ? document.getElementById(boxId) : null;
+                if (!modal) return;
+                this.setBackgroundInert(true);
+                modal.classList.remove('hidden');
+                TimerManager.schedule(() => {
+                    if (modal.classList.contains('hidden')) return;
+                    if (box) box.classList.remove('scale-95');
+                    const focusBtn = focusBtnId ? document.getElementById(focusBtnId) : null;
+                    if (focusBtn) focusBtn.focus();
+                }, 20);
+            },
+
+            close(modalId, boxId, restoreFocus = true) {
+                const modal = document.getElementById(modalId);
+                const box = boxId ? document.getElementById(boxId) : null;
+                if (box) box.classList.add('scale-95');
+                if (modal) modal.classList.add('hidden');
+                this.setBackgroundInert(false);
+                if (restoreFocus && this.lastFocusedEl && typeof this.lastFocusedEl.focus === 'function') {
+                    try { this.lastFocusedEl.focus(); } catch (_) {}
+                }
+                this.lastFocusedEl = null;
+            }
+        };
+
+        /* =====================================================================
+           4. CORE 50 INTERNATIONAL LAW CURRICULUM (10 LEVELS x 5 = 50 CONCEPTS)
+              - Mapped 1:1 to Audited Dec 2026 – Dec 2031 Compendium (Series I–V)
+              - Progressive Tiers: The Seed (L1-2) -> The Sprout (L3-5)
+                -> The Stem (L6-8) -> The Bloom (L9-10)
+              - Every prompt strictly 9–12 words; balanced 9–12 word options
+              - 50/50 distinct dual-coding visualEmoji anchors
+              - 10/10 Endemic & Native Aotearoa Wildlife Cast (1 per Level)
+           ===================================================================== */
+        const allLevelsData = [
+            /* ===============================================================
+               SERIES I: FOUNDATIONS, SOVEREIGNTY & SOURCES (#1–#10)
+               =============================================================== */
+            {
+                id: 1,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '1. Seed: Countries & Promise Books',
+                icon: '📜',
+                subject: 'Series I: Sovereignty, Rule Books, Treaties, Habits & Golden Rules',
+                characterId: 'svg-piwakawaka',
+                questions: [
+                    {
+                        conceptNumber: 1,
+                        conceptName: 'State Sovereignty, Territorial Integrity & Digital Sovereignty',
+                        instruction: 'Why does every country look after its own home and computers?',
+                        visualEmoji: '🏰',
+                        options: [
+                            'Each country cares for its own land, people, and digital keys safely!',
+                            'Only the tallest snowy mountain gets to boss every other country around!',
+                            'Countries swap their garden fences every Tuesday for giant polka-dot umbrellas!'
+                        ],
+                        correctAnswer: 'Each country cares for its own land, people, and digital keys safely!',
+                        hint: 'Ooh, almost! Just like each whānau cares for its own home, every country looks after its own land and computer vaults!',
+                        successMsg: 'Ka pai! State and Digital Sovereignty mean every country has an equal right to care for its land, people, and computer data!'
+                    },
+                    {
+                        conceptNumber: 2,
+                        conceptName: 'Sources of International Law (ICJ Statute Article 38(1))',
+                        instruction: 'Where do countries look to find their shared world rules?',
+                        visualEmoji: '📚',
+                        options: [
+                            'In written promise-books, shared kind habits, and trusted world rule guides!',
+                            'Inside a giggling jellybean jar hidden under a sleepy garden toadstool!',
+                            'By asking fluffy white clouds to spell silly riddles across the sky!'
+                        ],
+                        correctAnswer: 'In written promise-books, shared kind habits, and trusted world rule guides!',
+                        hint: 'Good try! World rules come from written treaties, long-time shared habits, and helpful technical guides countries agree to use!',
+                        successMsg: 'Awesome! Countries find world law in written treaties, shared good habits, and helpful global standards!'
+                    },
+                    {
+                        conceptNumber: 3,
+                        conceptName: 'Law of Treaties (Pacta Sunt Servanda & VCLT)',
+                        instruction: 'Once countries sign a world promise-book, what must they do?',
+                        visualEmoji: '📜',
+                        options: [
+                            'Keep their written promises honestly and work together in good faith!',
+                            'Fold the big promise-book into noisy paper planes and forget it!',
+                            'Cross their fingers behind their backs whenever sunny wind blows sideways!'
+                        ],
+                        correctAnswer: 'Keep their written promises honestly and work together in good faith!',
+                        hint: 'Nearly! A signed treaty is a serious promise-book—countries must keep their word honestly!',
+                        successMsg: 'Tino pai! Keeping promises in good faith is the heart of treaty law all around the world!'
+                    },
+                    {
+                        conceptNumber: 4,
+                        conceptName: 'Customary International Law (CIL) & Opinio Juris',
+                        instruction: 'Can a kindness habit become a world rule without writing?',
+                        visualEmoji: '🤝',
+                        options: [
+                            'Yes! When countries practise a fair habit believing it is right!',
+                            'Only if twenty purple penguins tap-dance on a shiny brass trumpet!',
+                            'Never—every single playground rule disappears unless painted on a giant balloon!'
+                        ],
+                        correctAnswer: 'Yes! When countries practise a fair habit believing it is right!',
+                        hint: 'Almost! When countries everywhere share a steady, fair habit because they know it is right, it grows into a world custom!',
+                        successMsg: 'Ka pai! Customary law grows when countries everywhere follow a fair habit together—both on land and online!'
+                    },
+                    {
+                        conceptNumber: 5,
+                        conceptName: 'Peremptory Norms (Jus Cogens) & Erga Omnes Obligations',
+                        instruction: 'Are there super-important kindness rules that nobody can ever break?',
+                        visualEmoji: '🛡️',
+                        options: [
+                            'Yes! Golden rules against harming people protect everyone and never bend!',
+                            'No—countries can trade away kindness rules for shiny sparkly marbles!',
+                            'Only on sunny Thursdays when every clock wears a knitted woollen hat!'
+                        ],
+                        correctAnswer: 'Yes! Golden rules against harming people protect everyone and never bend!',
+                        hint: 'Ooh, close! Some golden rules—protecting people from harm and unfairness—stand above every deal and can never be broken!',
+                        successMsg: 'Brilliant! Unbreakable golden rules protect every person on Earth, and every country cares when they are kept!'
+                    }
+                ]
+            },
+            {
+                id: 2,
+                inCore50: true,
+                tier: 'The Seed',
+                title: '2. Seed: Neighbours & Fair Rules',
+                icon: '🧭',
+                subject: 'Series I: Island Homes, Borders, Care, Messengers & First Peoples',
+                characterId: 'svg-kekeno',
+                questions: [
+                    {
+                        conceptNumber: 6,
+                        conceptName: 'Statehood, Recognition & Non-State / Hyperscale Actors',
+                        instruction: 'What keeps Pacific island nations strong even when seas rise?',
+                        visualEmoji: '🏝️',
+                        options: [
+                            'World friends honour their nationhood and protect their safe digital records!',
+                            'Big tech companies take over islands and turn them into toy shops!',
+                            'Island names float away unless glued tightly onto giant cardboard boxes!'
+                        ],
+                        correctAnswer: 'World friends honour their nationhood and protect their safe digital records!',
+                        hint: 'Good try! Even when oceans rise, Pacific island nations stay recognised nations with protected digital archives and big tech must follow their rules!',
+                        successMsg: 'Ka pai! World law honours island statehood and makes sure huge global tech companies respect real countries!'
+                    },
+                    {
+                        conceptNumber: 7,
+                        conceptName: 'Jurisdiction, Extraterritoriality & Regulatory Spillover',
+                        instruction: 'If an app travels across borders, whose safety rules apply?',
+                        visualEmoji: '🧭',
+                        options: [
+                            'Apps must follow the safety rules where people actually use them!',
+                            'Any app floating through the clouds gets to make zero rules!',
+                            'Only the country with the loudest brass whistle sets internet rules!'
+                        ],
+                        correctAnswer: 'Apps must follow the safety rules where people actually use them!',
+                        hint: 'Nearly! When a far-away app visits families in another country, it must respect that country\'s safety rules too!',
+                        successMsg: 'Awesome! Jurisdiction helps countries protect their families even when apps and websites come from far away!'
+                    },
+                    {
+                        conceptNumber: 8,
+                        conceptName: 'State Responsibility, Cyber Attribution & Due Diligence (ILC ARSIWA)',
+                        instruction: 'What should a country do if sneaky computer tricks start there?',
+                        visualEmoji: '🧹',
+                        options: [
+                            'Take care to stop harm from spilling into neighbouring countries\' computers!',
+                            'Pretend the buzzing computers are just friendly bumblebees singing a tune!',
+                            'Hide all the cables under a giant fluffy patchwork picnic blanket!'
+                        ],
+                        correctAnswer: 'Take care to stop harm from spilling into neighbouring countries\' computers!',
+                        hint: 'Almost! Being a good world neighbour means taking care—due diligence—so harm does not spill out of your computers onto others!',
+                        successMsg: 'Tino pai! State responsibility means owning mistakes and taking care so cyber harm never spills into other lands!'
+                    },
+                    {
+                        conceptNumber: 9,
+                        conceptName: 'Sovereign, Diplomatic & Consular Immunities',
+                        instruction: 'Why do country messengers and their locked mailbags stay extra safe?',
+                        visualEmoji: '✉️',
+                        options: [
+                            'So countries can always talk peacefully, even when they strongly disagree!',
+                            'Because diplomatic messengers carry secret recipes for giant rainbow pancakes!',
+                            'So friendly pigeons can take cosy afternoon naps inside leather suitcases!'
+                        ],
+                        correctAnswer: 'So countries can always talk peacefully, even when they strongly disagree!',
+                        hint: 'Ooh, close! Protecting visiting diplomats and their locked paper or digital messages keeps peaceful talking doors open!',
+                        successMsg: 'Ka pai! Diplomatic safety protects messengers and their private messages so nations can always talk out problems peacefully!'
+                    },
+                    {
+                        conceptNumber: 10,
+                        conceptName: 'Self-Determination & Indigenous Peoples\' Rights (UNDRIP)',
+                        instruction: 'What does world law say about Indigenous peoples and their lands?',
+                        visualEmoji: '🌿',
+                        options: [
+                            'First peoples have the right to decide freely about land and culture!',
+                            'Strangers can borrow ancient stories and rivers without ever asking first!',
+                            'Only shiny robots get to vote on how sacred forests grow!'
+                        ],
+                        correctAnswer: 'First peoples have the right to decide freely about land and culture!',
+                        hint: 'Good thinking! Under UNDRIP and Te Tiriti o Waitangi, Indigenous peoples have the right to free, informed choice over their lands, stories, and futures!',
+                        successMsg: 'Brilliant! Self-determination honours Indigenous peoples\' voice, consent, and guardianship over their lands, languages, and culture!'
+                    }
+                ]
+            },
+
+            /* ===============================================================
+               SERIES II: PEACE, SECURITY, HUMANITARIAN & CRIMINAL LAW (#11–#20)
+               =============================================================== */
+            {
+                id: 3,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '3. Sprout: Peacekeepers & Kind Shields',
+                icon: '🕊️',
+                subject: 'Series II: Peace Rules, Fair Votes, Safe Helpers, Councils & Truth',
+                characterId: 'svg-kiwi',
+                questions: [
+                    {
+                        conceptNumber: 11,
+                        conceptName: 'Prohibition on the Use of Force & Self-Defence (UN Charter Arts. 2(4) & 51)',
+                        instruction: 'What is the very first peace rule in the UN Charter?',
+                        visualEmoji: '🕊️',
+                        options: [
+                            'Countries must solve problems peacefully—never pushing or breaking others\' power!',
+                            'Whichever country shouts the loudest wins every sunny hill and playground!',
+                            'Countries should challenge each other to giant mud-pie throwing contests!'
+                        ],
+                        correctAnswer: 'Countries must solve problems peacefully—never pushing or breaking others\' power!',
+                        hint: 'Ooh, close! The UN Charter says countries must stay peaceful—both on land and online—and only defend themselves if attacked!',
+                        successMsg: 'Ka pai! The peace rule asks all nations to settle disagreements calmly instead of using force or hurting vital networks!'
+                    },
+                    {
+                        conceptNumber: 12,
+                        conceptName: 'Principle of Non-Intervention & Cognitive / Electoral Interference',
+                        instruction: 'Should outside countries meddle in a neighbour\'s fair voting day?',
+                        visualEmoji: '🗳️',
+                        options: [
+                            'No! Every country\'s people deserve honest, trick-free choices of their own!',
+                            'Yes! Sending fake computer cartoons makes every voting line funnier!',
+                            'Yes! Only cheeky parrots from across the sea should pick class leaders!'
+                        ],
+                        correctAnswer: 'No! Every country\'s people deserve honest, trick-free choices of their own!',
+                        hint: 'Good try! Respecting neighbours means staying out of their private voting choices and never sending tricky fake messages!',
+                        successMsg: 'Awesome! Non-intervention protects every community\'s right to choose its own leaders fairly without outside tricks!'
+                    },
+                    {
+                        conceptNumber: 13,
+                        conceptName: 'International Humanitarian Law (IHL) & Cyber / Autonomous Warfare',
+                        instruction: 'Even during big troubles, who must world rules always protect?',
+                        visualEmoji: '🏥',
+                        options: [
+                            'Families, children, schools, and hospitals—with humans always responsible for tools!',
+                            'Only shiny golden statues sitting quietly inside fancy museum hallways!',
+                            'Nobody needs rules once bright blinking computer screens take charge!'
+                        ],
+                        correctAnswer: 'Families, children, schools, and hospitals—with humans always responsible for tools!',
+                        hint: 'Nearly! Humanitarian rules are a kind shield keeping families, schools, and hospitals safe—and humans must always stay in charge of machines!',
+                        successMsg: 'Tino pai! Humanitarian law protects everyday families, schools, and doctors, and insists real humans remain accountable for smart tools!'
+                    },
+                    {
+                        conceptNumber: 14,
+                        conceptName: 'Collective Security, UN Security Council & Multilateral Sanctions',
+                        instruction: 'How do nations team up peacefully when someone breaks peace rules?',
+                        visualEmoji: '🏛️',
+                        options: [
+                            'They meet together and pause unfair trading to encourage calm peace!',
+                            'They hide all the world\'s shoelaces inside a giant striped circus tent!',
+                            'They paint huge purple polka-dots onto passing delivery trucks outdoors!'
+                        ],
+                        correctAnswer: 'They meet together and pause unfair trading to encourage calm peace!',
+                        hint: 'Almost! Countries use world councils and peaceful money-or-trade pauses to stand up for peace together!',
+                        successMsg: 'Ka pai! Collective security lets nations work together peacefully to protect safety and fairness across the globe!'
+                    },
+                    {
+                        conceptNumber: 15,
+                        conceptName: 'International Criminal Law (ICL) & Digital Evidence Accountability',
+                        instruction: 'How do world judges check if photo or video clues are real?',
+                        visualEmoji: '📷',
+                        options: [
+                            'They check trusted stamps carefully so fake clips never fool anyone!',
+                            'They flip a shiny chocolate coin and guess which picture looks bright!',
+                            'They ask a sleepy teddy bear to vote on every blurry photograph!'
+                        ],
+                        correctAnswer: 'They check trusted stamps carefully so fake clips never fool anyone!',
+                        hint: 'Ooh, close! Fair world courts carefully verify digital photos and videos with honest proof stamps so truth always wins!',
+                        successMsg: 'Brilliant! Checking digital clues carefully helps fair world courts protect people and tell real truth from pretend fakes!'
+                    }
+                ]
+            },
+            {
+                id: 4,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '4. Sprout: Oceans, Cables & Starry Skies',
+                icon: '🛰️',
+                subject: 'Series II: Cyber Safety, Safe Tech, Sea Cables, Boats & Space',
+                characterId: 'svg-kereru',
+                questions: [
+                    {
+                        conceptNumber: 16,
+                        conceptName: 'Transnational Cybercrime & Cross-Border Electronic Evidence',
+                        instruction: 'How do countries stop sneaky computer thieves while guarding privacy?',
+                        visualEmoji: '🕵️',
+                        options: [
+                            'Police share clues fairly across borders while respecting honest people\'s rights!',
+                            'Unplug every single computer on Earth and mail muddy pinecones instead!',
+                            'Let sneaky computer foxes keep everyone\'s passwords inside a tree hollow!'
+                        ],
+                        correctAnswer: 'Police share clues fairly across borders while respecting honest people\'s rights!',
+                        hint: 'Good try! Countries cooperate to stop online tricksters—while making sure fair privacy safeguards protect everyday families!',
+                        successMsg: 'Ka pai! Cross-border cyber safety rules help nations stop online tricks while protecting innocent people\'s privacy!'
+                    },
+                    {
+                        conceptNumber: 17,
+                        conceptName: 'Export Controls, Dual-Use Technologies & Strategic Arms Control',
+                        instruction: 'Why do countries check super-powerful computer chips before shipping far?',
+                        visualEmoji: '📦',
+                        options: [
+                            'To make sure powerful tools help people safely instead of causing harm!',
+                            'To check whether tiny computer chips prefer strawberry or vanilla ice-cream!',
+                            'Because shiny boxes love travelling slowly on giant inflatable rubber ducks!'
+                        ],
+                        correctAnswer: 'To make sure powerful tools help people safely instead of causing harm!',
+                        hint: 'Nearly! Some super-smart tools can help or hurt, so countries carefully check where they go to keep the world safe!',
+                        successMsg: 'Awesome! Smart sharing checks help make sure powerful technology is used for safe, peaceful good!'
+                    },
+                    {
+                        conceptNumber: 18,
+                        conceptName: 'Critical Infrastructure Protection & Submarine Cable Security',
+                        instruction: 'What carries almost all internet messages between far-away islands?',
+                        visualEmoji: '🔌',
+                        options: [
+                            'Special under-sea cables on the ocean floor that nations protect together!',
+                            'A speedy team of dolphins balancing glowing tablets on their noses!',
+                            'Giant invisible paper cups tied together with colourful stretchy knitting yarn!'
+                        ],
+                        correctAnswer: 'Special under-sea cables on the ocean floor that nations protect together!',
+                        hint: 'Almost! Deep on the ocean floor lie amazing under-sea cables linking Aotearoa to the world—and sea rules protect them!',
+                        successMsg: 'Tino pai! Under-sea cables connect our whole world, so international law helps ships and nations keep them safe!'
+                    },
+                    {
+                        conceptNumber: 19,
+                        conceptName: 'International Law of the Sea (UNCLOS) & Maritime Zones',
+                        instruction: 'How do ocean rules help coastal towns and far-out ships share?',
+                        visualEmoji: '⛵',
+                        options: [
+                            'Clear sea zones protect coastal fish while letting safe ships sail!',
+                            'Every single pirate hat gets to claim the whole salty ocean!',
+                            'Boats can only float straight north whenever bright yellow starfish blink!'
+                        ],
+                        correctAnswer: 'Clear sea zones protect coastal fish while letting safe ships sail!',
+                        hint: 'Ooh, close! UNCLOS sets fair ocean zones so countries care for nearby waters and ships—even smart new ships—sail safely!',
+                        successMsg: 'Ka pai! The Law of the Sea shares our big blue oceans fairly between coastal caretakers and travelling ships!'
+                    },
+                    {
+                        conceptNumber: 20,
+                        conceptName: 'Outer Space Law & Orbital Spectrum / Mega-Constellation Governance',
+                        instruction: 'Who owns the Moon, stars, and busy satellite lanes up high?',
+                        visualEmoji: '🛰️',
+                        options: [
+                            'Nobody owns space—all nations share sky lanes and clean up litter!',
+                            'The first astronaut to plant a bouncy flag owns every star!',
+                            'Space belongs to whichever glowing rocket paints the biggest purple stripe!'
+                        ],
+                        correctAnswer: 'Nobody owns space—all nations share sky lanes and clean up litter!',
+                        hint: 'Good thinking! Outer space belongs to everyone peacefully—so countries share radio waves cleanly and tidy up old satellites!',
+                        successMsg: 'Brilliant! Outer Space Law keeps the Moon, stars, and busy satellite paths peaceful, shared, and tidy for everyone!'
+                    }
+                ]
+            },
+
+            /* ===============================================================
+               SERIES III: HUMAN RIGHTS, LABOUR, HEALTH & INDIGENOUS DATA (#21–#30)
+               =============================================================== */
+            {
+                id: 5,
+                inCore50: true,
+                tier: 'The Sprout',
+                title: '5. Sprout: Rights, Privacy & Fair Work',
+                icon: '💖',
+                subject: 'Series III: Kind Rights, Māori Data, Inclusion, Privacy & Workers',
+                characterId: 'svg-kea',
+                questions: [
+                    {
+                        conceptNumber: 21,
+                        conceptName: 'International Human Rights Law (IHRL) & Extraterritorial Digital Rights',
+                        instruction: 'Do your kindness and safety rights still count when using screens?',
+                        visualEmoji: '💖',
+                        options: [
+                            'Yes! Every child\'s rights to safety, voice, and privacy work online!',
+                            'No—human rights fall asleep the moment anyone taps a glass screen!',
+                            'Only shiny cartoon frogs get safety rules inside colourful tablet games!'
+                        ],
+                        correctAnswer: 'Yes! Every child\'s rights to safety, voice, and privacy work online!',
+                        hint: 'Ooh, close! Human rights travel everywhere with you—at home, at kura, and on every computer or screen!',
+                        successMsg: 'Ka pai! Human rights protect every person\'s dignity, voice, and safety both in real life and online!'
+                    },
+                    {
+                        conceptNumber: 22,
+                        conceptName: 'Indigenous Data Sovereignty (CARE Principles & Te Mana Raraunga)',
+                        instruction: 'Who should guide stories and data about Māori and Indigenous peoples?',
+                        visualEmoji: '🪶',
+                        options: [
+                            'Indigenous communities themselves—using CARE and Te Mana Raraunga guardianship!',
+                            'Any random computer scraper collecting precious taonga stories without ever asking!',
+                            'A noisy wind-up clock guessing which ancient songs to sell online!'
+                        ],
+                        correctAnswer: 'Indigenous communities themselves—using CARE and Te Mana Raraunga guardianship!',
+                        hint: 'Good try! Indigenous Data Sovereignty means Māori and Indigenous communities stay kaitiaki—guardians—of their own data and knowledge!',
+                        successMsg: 'Awesome! CARE and Te Mana Raraunga honour Indigenous peoples\' right to govern their own data, stories, and languages!'
+                    },
+                    {
+                        conceptNumber: 23,
+                        conceptName: 'Algorithmic Non-Discrimination, Accessibility & UN CRPD Compliance',
+                        instruction: 'How should smart apps treat disabled learners and every unique person?',
+                        visualEmoji: '♿',
+                        options: [
+                            'Welcome everyone fairly with accessible tools and zero unfair computer sorting!',
+                            'Only let people who jump identically play with colourful learning screens!',
+                            'Hide every helpful voice button behind a tricky upside-down riddle box!'
+                        ],
+                        correctAnswer: 'Welcome everyone fairly with accessible tools and zero unfair computer sorting!',
+                        hint: 'Nearly! Under UN disability rights, smart computers must stay fair, accessible, and never leave anyone out!',
+                        successMsg: 'Tino pai! Fair, accessible technology welcomes every body and every mind—guided by human kindness!'
+                    },
+                    {
+                        conceptNumber: 24,
+                        conceptName: 'Cross-Border Privacy, Data Protection & Adequacy Frameworks',
+                        instruction: 'If your name travels to a computer overseas, what must follow?',
+                        visualEmoji: '🔏',
+                        options: [
+                            'Strong privacy promises and clear notices telling whānau where data goes!',
+                            'Giant megaphone announcements shouting everyone\'s home address across sunny parks!',
+                            'Nothing—private names turn into public confetti once they cross oceans!'
+                        ],
+                        correctAnswer: 'Strong privacy promises and clear notices telling whānau where data goes!',
+                        hint: 'Almost! Good privacy laws—like New Zealand\'s clear notice rules—make sure strong locks travel with your information overseas!',
+                        successMsg: 'Ka pai! Cross-border privacy rules keep your personal details safe and let families know whenever data is shared!'
+                    },
+                    {
+                        conceptNumber: 25,
+                        conceptName: 'International Labour Law (ILO) & Platform / AI-Augmented Work',
+                        instruction: 'How should apps treat delivery helpers and online workers everywhere?',
+                        visualEmoji: '👷',
+                        options: [
+                            'With fair pay, safe hours, and real humans checking tricky decisions!',
+                            'Let a grumpy blinking robot fire hardworking helpers without any talking!',
+                            'Pay busy helpers with three soggy cardboard tickets and zero rests!'
+                        ],
+                        correctAnswer: 'With fair pay, safe hours, and real humans checking tricky decisions!',
+                        hint: 'Ooh, close! Global worker rules protect fair pay, safe rest, and real human fairness—even when apps help organise jobs!',
+                        successMsg: 'Brilliant! International labour law makes sure workers everywhere enjoy safe conditions, fair pay, and respectful human oversight!'
+                    }
+                ]
+            },
+            {
+                id: 6,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '6. Stem: Safe Havens, Health & Culture',
+                icon: '🩺',
+                subject: 'Series III: Safe Homes, Global Health, Fair Shops, Heritage & DPI',
+                characterId: 'svg-whio',
+                questions: [
+                    {
+                        conceptNumber: 26,
+                        conceptName: 'International Refugee, Migration & Biometric Identity Law',
+                        instruction: 'How should world rules welcome families leaving storms or unsafe places?',
+                        visualEmoji: '🏠',
+                        options: [
+                            'Keep them safe with kindness, fair checks, and respectful private IDs!',
+                            'Let a strict face-scanning robot decide who gets a warm blanket!',
+                            'Tell tired travelling families to build giant treehouses out of clouds!'
+                        ],
+                        correctAnswer: 'Keep them safe with kindness, fair checks, and respectful private IDs!',
+                        hint: 'Good try! World protection rules keep displaced families safe—never sending them back into danger and never letting cold machines judge feelings!',
+                        successMsg: 'Ka pai! Safe-haven laws protect families seeking safety with Manaakitanga, human fairness, and respectful identity care!'
+                    },
+                    {
+                        conceptNumber: 27,
+                        conceptName: 'Global Health Law, IHR Amendments & the WHO Pandemic Agreement',
+                        instruction: 'How do countries team up quickly when a brand-new germ appears?',
+                        visualEmoji: '🩺',
+                        options: [
+                            'Share science clues fast and share helpful medicines fairly with everyone!',
+                            'Keep every doctor\'s clue locked inside one secret castle forever!',
+                            'Ask sneezing grasshoppers to blow healing bubbles across seven snowy mountains!'
+                        ],
+                        correctAnswer: 'Share science clues fast and share helpful medicines fairly with everyone!',
+                        hint: 'Nearly! The WHO Pandemic Agreement helps countries share germ clues rapidly AND share vaccines and care fairly around the globe!',
+                        successMsg: 'Awesome! Global health law helps doctors everywhere share discoveries swiftly so every nation can stay healthy together!'
+                    },
+                    {
+                        conceptNumber: 28,
+                        conceptName: 'Business and Human Rights (UNGPs) & Mandatory Supply Chain Due Diligence',
+                        instruction: 'What should big toy and phone makers check about their parts?',
+                        visualEmoji: '🎒',
+                        options: [
+                            'Check every farm, mine, and factory so nobody was treated unfairly!',
+                            'Close both eyes tightly and never ask who made shiny batteries!',
+                            'Only check whether cardboard boxes smell faintly like buttered popcorn!'
+                        ],
+                        correctAnswer: 'Check every farm, mine, and factory so nobody was treated unfairly!',
+                        hint: 'Almost! Responsible businesses check their whole supply chain from start to finish so workers and nature stay respected!',
+                        successMsg: 'Tino pai! Supply-chain care makes sure the phones, toys, and clothes we use are made fairly and kindly!'
+                    },
+                    {
+                        conceptNumber: 29,
+                        conceptName: 'Cultural Heritage, Digital Preservation & UNESCO Normative Standards',
+                        instruction: 'Why does UNESCO help save old treasures, songs, and rare languages?',
+                        visualEmoji: '🏺',
+                        options: [
+                            'So precious human stories and languages stay alive—even in digital vaults!',
+                            'So rusty robot dinosaurs can trade ancient drums for plastic spoons!',
+                            'Because old songs disappear if nobody paints them bright neon orange!'
+                        ],
+                        correctAnswer: 'So precious human stories and languages stay alive—even in digital vaults!',
+                        hint: 'Ooh, close! UNESCO protects amazing places, art, and languages—including small and Indigenous languages in modern computers!',
+                        successMsg: 'Ka pai! Protecting cultural heritage and languages keeps every community\'s treasures shining for future tamariki!'
+                    },
+                    {
+                        conceptNumber: 30,
+                        conceptName: 'Global Digital Public Infrastructure (DPI) & Digital Inclusion Norms',
+                        instruction: 'How do shared digital roads help every town join in safely?',
+                        visualEmoji: '🌉',
+                        options: [
+                            'Open, safe digital IDs and payments connect everyone with strong privacy!',
+                            'One bossy secret tollgate charges twenty giant marbles for every click!',
+                            'Only shiny purple scooters are allowed to cross electronic bridges!'
+                        ],
+                        correctAnswer: 'Open, safe digital IDs and payments connect everyone with strong privacy!',
+                        hint: 'Good thinking! Digital Public Infrastructure works like safe public bridges—open, fair, accessible, and privacy-protected for all!',
+                        successMsg: 'Brilliant! Shared Digital Public Infrastructure helps families everywhere access safe payments, learning, and public services!'
+                    }
+                ]
+            },
+
+            /* ===============================================================
+               SERIES IV: ECONOMIC, TRADE, TAX, IP & FINANCIAL LAW (#31–#40)
+               =============================================================== */
+            {
+                id: 7,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '7. Stem: World Trade & Clever Ideas',
+                icon: '🚢',
+                subject: 'Series IV: Fair Trade, Digital Swaps, Promises, Creators & Taxes',
+                characterId: 'svg-tui',
+                questions: [
+                    {
+                        conceptNumber: 31,
+                        conceptName: 'Multilateral Trade Law (WTO), Non-Discrimination & Security Exceptions',
+                        instruction: 'How do world trade rules help countries swap apples and kiwifruit?',
+                        visualEmoji: '🚢',
+                        options: [
+                            'Treat trading partners fairly while still keeping genuine safety guards intact!',
+                            'Charge giant surprise fees only to boats wearing polka-dot sails!',
+                            'Swap delicious green kiwifruit exclusively for squeaky cardboard top hats!'
+                        ],
+                        correctAnswer: 'Treat trading partners fairly while still keeping genuine safety guards intact!',
+                        hint: 'Ooh, close! Fair world trade rules treat friends evenly so food and goods flow smoothly, while still allowing real safety checks!',
+                        successMsg: 'Ka pai! Fair trade rules keep food, toys, and tools moving smoothly between countries with clear, balanced safeguards!'
+                    },
+                    {
+                        conceptNumber: 32,
+                        conceptName: 'Digital Trade Law, E-Commerce Duties & Data Flow Agreements',
+                        instruction: 'How do digital trade deals like DEPA help songs travel online?',
+                        visualEmoji: '💻',
+                        options: [
+                            'Friendly nations agree to keep digital downloads smooth, fair, and trusted!',
+                            'Every single email must carry five sticky postage stamps in envelopes!',
+                            'Websites can only travel across oceans inside giant floating glass bottles!'
+                        ],
+                        correctAnswer: 'Friendly nations agree to keep digital downloads smooth, fair, and trusted!',
+                        hint: 'Good try! Countries like Aotearoa New Zealand and Singapore sign smart digital deals so e-books, songs, and apps travel smoothly!',
+                        successMsg: 'Awesome! Digital trade agreements keep online stories, learning apps, and trusted digital tools flowing fairly across borders!'
+                    },
+                    {
+                        conceptNumber: 33,
+                        conceptName: 'International Investment Law & ISDS Reform',
+                        instruction: 'When helpers build solar parks abroad, how do rules stay balanced?',
+                        visualEmoji: '🏗️',
+                        options: [
+                            'Protect fair builders while letting countries pass clean, healthy safety laws!',
+                            'Let visiting builders cancel every local park and clean-water rule!',
+                            'Make visiting builders balance five sunny solar panels on one toe!'
+                        ],
+                        correctAnswer: 'Protect fair builders while letting countries pass clean, healthy safety laws!',
+                        hint: 'Nearly! Modern investment rules stay balanced—being fair to builders while keeping countries free to protect nature and health!',
+                        successMsg: 'Tino pai! Balanced investment rules encourage helpful building while protecting every country\'s right to care for health and nature!'
+                    },
+                    {
+                        conceptNumber: 34,
+                        conceptName: 'International Intellectual Property Law (TRIPS/WIPO) & Generative AI',
+                        instruction: 'Who deserves credit when artists paint pictures or share traditional knowledge?',
+                        visualEmoji: '🎨',
+                        options: [
+                            'Real human creators and knowledge-holders—never copying them unfairly with AI!',
+                            'A sleepy computer printer gets to keep every artist\'s gold trophy!',
+                            'Whoever yells "finders keepers" loudest owns every song in the library!'
+                        ],
+                        correctAnswer: 'Real human creators and knowledge-holders—never copying them unfairly with AI!',
+                        hint: 'Almost! Creative rules honour real artists, inventors, and traditional knowledge-holders—and set fair rules for AI learning!',
+                        successMsg: 'Ka pai! World creator rules protect human artists, inventors, and Indigenous knowledge so creativity stays respected!'
+                    },
+                    {
+                        conceptNumber: 35,
+                        conceptName: 'International Tax Law: OECD Pillar Two & UN Tax Convention',
+                        instruction: 'Why do countries agree on fair global taxes for huge companies?',
+                        visualEmoji: '🧾',
+                        options: [
+                            'So big global companies pay a fair share for shared schools and roads!',
+                            'So giant companies can hide every single gold coin inside cloud castles!',
+                            'Because shiny tax forms love being folded into tiny origami kangaroos!'
+                        ],
+                        correctAnswer: 'So big global companies pay a fair share for shared schools and roads!',
+                        hint: 'Ooh, close! Global tax cooperation helps make sure huge border-crossing companies contribute fairly wherever they earn!',
+                        successMsg: 'Brilliant! Global tax agreements help countries fund kura, hospitals, and parks fairly across the whole world!'
+                    }
+                ]
+            },
+            {
+                id: 8,
+                inCore50: true,
+                tier: 'The Stem',
+                title: '8. Stem: Honest Coins & Global Markets',
+                icon: '🏦',
+                subject: 'Series IV: Safe Banks, Fair Shops, E-Papers, Honesty & Storm Pauses',
+                characterId: 'svg-ruru',
+                questions: [
+                    {
+                        conceptNumber: 36,
+                        conceptName: 'International Monetary, Banking & Cross-Border Digital Asset Regulation',
+                        instruction: 'How do world bank helpers keep digital coins and savings safe?',
+                        visualEmoji: '🏦',
+                        options: [
+                            'Check that digital money has real, honest backing and strong locks!',
+                            'Store everyone\'s piggy-bank coins inside wobbly jelly towers on beaches!',
+                            'Trade shiny savings for invisible magic beans drawn with disappearing ink!'
+                        ],
+                        correctAnswer: 'Check that digital money has real, honest backing and strong locks!',
+                        hint: 'Good try! World banking rules make sure banks and digital coins keep safe real reserves and steady computer shields!',
+                        successMsg: 'Ka pai! Global money rules keep banks and digital payments steady, honest, and safe for families everywhere!'
+                    },
+                    {
+                        conceptNumber: 37,
+                        conceptName: 'International Competition / Antitrust Law & Digital Gatekeeper Regulation',
+                        instruction: 'Why shouldn\'t one giant app store lock out small new makers?',
+                        visualEmoji: '⚖️',
+                        options: [
+                            'Fair open markets let clever small creators share fresh ideas too!',
+                            'Because one giant bossy shop should sell only plain grey socks!',
+                            'So tiny inventors have to climb giant beanstalks just to sell toys!'
+                        ],
+                        correctAnswer: 'Fair open markets let clever small creators share fresh ideas too!',
+                        hint: 'Nearly! Fair competition rules stop giant gatekeepers from blocking small creators—keeping choices fresh, fair, and friendly!',
+                        successMsg: 'Awesome! Fair competition rules give small makers a fair turn and stop sneaky computer price tricks!'
+                    },
+                    {
+                        conceptNumber: 38,
+                        conceptName: 'International Commercial Law, UNCITRAL & Electronic Transferable Records',
+                        instruction: 'How do paper-free shipping tickets help ships unload cargo faster?',
+                        visualEmoji: '📑',
+                        options: [
+                            'Trusted electronic trade papers save trees and stay backed by real courts!',
+                            'Ships toss soggy cardboard notes overboard hoping hungry crabs read them!',
+                            'Every cargo box writes its own silly poem and ignores real judges!'
+                        ],
+                        correctAnswer: 'Trusted electronic trade papers save trees and stay backed by real courts!',
+                        hint: 'Almost! Smart UN electronic trade rules let ships use safe, tree-saving digital receipts—always backed by fair real-world courts!',
+                        successMsg: 'Tino pai! Trusted electronic trade documents save mountains of paper and help world goods arrive smoothly!'
+                    },
+                    {
+                        conceptNumber: 39,
+                        conceptName: 'International Anti-Corruption, AML/CFT & Beneficial Ownership Transparency',
+                        instruction: 'Why do honest rules shine a bright torch on mystery money?',
+                        visualEmoji: '🔦',
+                        options: [
+                            'Knowing who truly owns money stops sneaky bribes and unfair cheating!',
+                            'Because shiny gold coins love playing midnight hide-and-seek inside mud puddles!',
+                            'To see if striped paper banknotes glow bright green under birthday candles!'
+                        ],
+                        correctAnswer: 'Knowing who truly owns money stops sneaky bribes and unfair cheating!',
+                        hint: 'Ooh, close! Clear, honest ownership records stop hidden cheating so public money goes to real community care!',
+                        successMsg: 'Ka pai! Honesty and transparency rules shine a bright light on hidden money to protect fair communities!'
+                    },
+                    {
+                        conceptNumber: 40,
+                        conceptName: 'Sovereign Debt Restructuring & International Development Finance Law',
+                        instruction: 'What clever pause helps a country hit by a huge cyclone?',
+                        visualEmoji: '🌤️',
+                        options: [
+                            'A storm-pause promise lets it fix homes first before repaying loans!',
+                            'Send twenty marching bands to play extra loud tubas in the rain!',
+                            'Demand double giant payments the very morning after roofs blow off!'
+                        ],
+                        correctAnswer: 'A storm-pause promise lets it fix homes first before repaying loans!',
+                        hint: 'Good thinking! Climate-resilient storm-pause clauses let countries hit by disasters pause loan payments and rebuild homes first!',
+                        successMsg: 'Brilliant! Storm-pause loan promises show real world kindness, helping communities rebuild safely after big weather!'
+                    }
+                ]
+            },
+
+            /* ===============================================================
+               SERIES V: COMMONS, CLIMATE, AI, PQC & DISPUTE RESOLUTION (#41–#50)
+               =============================================================== */
+            {
+                id: 9,
+                inCore50: true,
+                tier: 'The Bloom',
+                title: '9. Bloom: Earth, High Seas & Kind AI',
+                icon: '🐋',
+                subject: 'Series V: Clean Nature, Climate Care, High Seas, Safe AI & Standards',
+                characterId: 'svg-takahe',
+                questions: [
+                    {
+                        conceptNumber: 41,
+                        conceptName: 'International Environmental Law: Prevention, Precaution & CBDR-RC',
+                        instruction: 'What does nature\'s golden "no-harm" rule ask of every country?',
+                        visualEmoji: '🌳',
+                        options: [
+                            'Keep rivers, air, and huge computer centres clean for neighbouring lands!',
+                            'Sweep noisy smoky clouds quietly over the fence into another backyard!',
+                            'Paint wilted brown forest leaves bright emerald green with messy crayons!'
+                        ],
+                        correctAnswer: 'Keep rivers, air, and huge computer centres clean for neighbouring lands!',
+                        hint: 'Ooh, close! Environmental Kaitiakitanga asks every country to prevent pollution—including water and energy care for giant data centres!',
+                        successMsg: 'Ka pai! The no-harm rule protects our shared rivers, forests, and air—even as we power modern computers!'
+                    },
+                    {
+                        conceptNumber: 42,
+                        conceptName: 'International Climate Law, Paris Agreement & ICJ Climate Accountability',
+                        instruction: 'What did the World Court say about caring for our climate?',
+                        visualEmoji: '🌡️',
+                        options: [
+                            'Countries have a real duty to cut pollution and protect Earth!',
+                            'Only tiny singing crickets are responsible for cooling down hot summers!',
+                            'Countries can ignore the sky until icebergs learn to roller-skate!'
+                        ],
+                        correctAnswer: 'Countries have a real duty to cut pollution and protect Earth!',
+                        hint: 'Good try! The World Court confirmed that every country has a real legal duty to work hard and protect our shared climate!',
+                        successMsg: 'Awesome! World climate law and the ICJ remind every nation to protect our planet for kids today and tomorrow!'
+                    },
+                    {
+                        conceptNumber: 43,
+                        conceptName: 'Marine Biodiversity Beyond National Jurisdiction (BBNJ / High Seas Treaty)',
+                        instruction: 'How does the brand-new High Seas Treaty protect deep blue oceans?',
+                        visualEmoji: '🐋',
+                        options: [
+                            'Creates safe ocean parks for whales and shares sea science fairly!',
+                            'Builds giant glowing underwater roller-coasters across every deep coral reef!',
+                            'Gives the whole deep ocean exclusively to one grumpy tin submarine!'
+                        ],
+                        correctAnswer: 'Creates safe ocean parks for whales and shares sea science fairly!',
+                        hint: 'Nearly! The new High Seas Treaty protects two-thirds of our ocean with marine parks and fair sharing of ocean discoveries!',
+                        successMsg: 'Tino pai! The High Seas Treaty guards whales, reefs, and deep-sea wonders beyond every coast for all humankind!'
+                    },
+                    {
+                        conceptNumber: 44,
+                        conceptName: 'Global AI Governance, Binding Treaties & Risk-Tiered Regulation',
+                        instruction: 'How do countries keep helpful AI smart, safe, and human-friendly?',
+                        visualEmoji: '🤖',
+                        options: [
+                            'Test high-risk AI carefully, ban tricks, and keep humans in charge!',
+                            'Give shiny chat robots crowns and let them run every school alone!',
+                            'Never test new smart computers because blinking lights always guess right!'
+                        ],
+                        correctAnswer: 'Test high-risk AI carefully, ban tricks, and keep humans in charge!',
+                        hint: 'Almost! World AI rules check big risks carefully, stop harmful tricks, and keep real, caring humans in charge!',
+                        successMsg: 'Ka pai! Global AI treaties and safety rules make sure smart technology always stays tested, kind, and human-guided!'
+                    },
+                    {
+                        conceptNumber: 45,
+                        conceptName: 'International Technical Standards & Cyber-Resilience Compliance',
+                        instruction: 'Why do engineers everywhere use shared safety checklists for gadgets?',
+                        visualEmoji: '📐',
+                        options: [
+                            'Shared safety checklists keep smart toys and computers sturdy and safe!',
+                            'Because engineers secretly build every smartphone out of wobbly marshmallow bricks!',
+                            'So computer plugs never fit into any wall socket anywhere on Earth!'
+                        ],
+                        correctAnswer: 'Shared safety checklists keep smart toys and computers sturdy and safe!',
+                        hint: 'Ooh, close! Global engineering checklists—like ISO safety standards—help gadgets work together cleanly and resist cyber bugs!',
+                        successMsg: 'Brilliant! Shared technical standards turn big safety laws into sturdy, reliable everyday technology around the world!'
+                    }
+                ]
+            },
+            {
+                id: 10,
+                inCore50: true,
+                tier: 'The Bloom',
+                title: '10. Bloom: Future Locks & World Peacemakers',
+                icon: '🌍',
+                subject: 'Series V: Future Locks, Real Labels, Peace Tables, Rules & Sky-Eyes',
+                characterId: 'svg-kakapo',
+                questions: [
+                    {
+                        conceptNumber: 46,
+                        conceptName: 'Post-Quantum Cryptography (PQC) Governance & Cryptographic Sovereignty',
+                        instruction: 'Why are countries building extra-strong "future locks" for secret messages?',
+                        visualEmoji: '🔐',
+                        options: [
+                            'So tomorrow\'s super-fast computers can never peek at today\'s private secrets!',
+                            'Because old padlocks got bored and floated away on soapy bubbles!',
+                            'To stop friendly squirrels from reading bedtime recipes inside acorn shells!'
+                        ],
+                        correctAnswer: 'So tomorrow\'s super-fast computers can never peek at today\'s private secrets!',
+                        hint: 'Good try! Upgrading early to clever maths "future locks" keeps private hospital, bank, and country secrets safe for years ahead!',
+                        successMsg: 'Ka pai! Post-Quantum Cryptography builds extra-strong future locks today so private information stays safe tomorrow!'
+                    },
+                    {
+                        conceptNumber: 47,
+                        conceptName: 'Synthetic Media Provenance, Content Authentication & Information Integrity',
+                        instruction: 'Why should AI-made pictures and videos carry a clear honesty label?',
+                        visualEmoji: '🏷️',
+                        options: [
+                            'So everyone can easily tell real photos apart from make-believe art!',
+                            'Because computer cartoons refuse to smile unless wearing sparkly gold stickers!',
+                            'So sneaky tricksters can mix up real news and silly fairy-tales!'
+                        ],
+                        correctAnswer: 'So everyone can easily tell real photos apart from make-believe art!',
+                        hint: 'Nearly! Clear honesty stamps—like digital content labels—help families instantly spot what is a real camera photo and what is AI art!',
+                        successMsg: 'Awesome! Honesty labels and C2PA stamps help everyone enjoy creative AI art without ever being tricked by fakes!'
+                    },
+                    {
+                        conceptNumber: 48,
+                        conceptName: 'International Dispute Resolution: Adjudication, Arbitration & ODR',
+                        instruction: 'When two countries disagree, where can they sort things out calmly?',
+                        visualEmoji: '🪑',
+                        options: [
+                            'At peaceful world courts and talking tables with fair human judges!',
+                            'Inside a noisy bouncy castle where the highest jumper takes everything!',
+                            'By asking a spinning weathervane to pick a winner by luck!'
+                        ],
+                        correctAnswer: 'At peaceful world courts and talking tables with fair human judges!',
+                        hint: 'Almost! World courts, mediators, and online talking tables help countries and people solve tricky disagreements calmly and fairly!',
+                        successMsg: 'Tino pai! Peaceful talking tables and fair human judges help the whole world solve disagreements with respect!'
+                    },
+                    {
+                        conceptNumber: 49,
+                        conceptName: 'Private International Law (Conflict of Laws) in Distributed Networks',
+                        instruction: 'If an online problem crosses three countries, how do judges decide?',
+                        visualEmoji: '🧩',
+                        options: [
+                            'Clear matching rules pick the fairest court and law for everyone!',
+                            'Everyone tosses puzzle pieces into the air and walks away confused!',
+                            'Only the country with the purplest postage stamp gets to decide!'
+                        ],
+                        correctAnswer: 'Clear matching rules pick the fairest court and law for everyone!',
+                        hint: 'Ooh, close! Private International Law works like clever puzzle-matching rules so cross-border internet problems always find a fair court!',
+                        successMsg: 'Ka pai! Smart matching rules make sure cross-border online disputes always have a clear, fair home in court!'
+                    },
+                    {
+                        conceptNumber: 50,
+                        conceptName: 'Treaty Compliance, Verification & Satellite / AI Monitoring Regimes',
+                        instruction: 'How do peaceful sky satellites help check our big world promises?',
+                        visualEmoji: '🔭',
+                        options: [
+                            'They spot green forests, clean air, and safe whales from above!',
+                            'They beam giant sparkly disco balls down onto sleepy mountain sheep!',
+                            'They hide inside fluffy thunderclouds so nobody can check any promises!'
+                        ],
+                        correctAnswer: 'They spot green forests, clean air, and safe whales from above!',
+                        hint: 'You built all 49 steps for this grand discovery—peaceful sky-eyes help verify climate, forest, and ocean promises honestly!',
+                        successMsg: 'Tino pai rawa atu! Peaceful sky-eyes and checked science help the whole world keep its promises for peace, people, and planet!'
+                    }
+                ]
+            }
+        ];
+
+        /* =====================================================================
+           5. DYNAMIC CURRICULUM HELPER (Zero Hardcoded 10/50 Caps)
+              - Scales automatically to whatever levels exist in allLevelsData
+           ===================================================================== */
+        const CurriculumHelper = {
+            mode: 'core50',
+
+            getActiveLevels() {
+                return allLevelsData.filter(lvl => lvl.inCore50);
+            },
+
+            getAllConceptSet() {
+                const valid = new Set();
+                allLevelsData.forEach(lvl => {
+                    lvl.questions.forEach(q => valid.add(q.conceptNumber));
+                });
+                return valid;
+            },
+
+            getActiveConceptSet() {
+                const active = new Set();
+                this.getActiveLevels().forEach(lvl => {
+                    lvl.questions.forEach(q => active.add(q.conceptNumber));
+                });
+                return active;
+            },
+
+            getTotalActiveConcepts() {
+                return this.getActiveLevels().reduce((sum, lvl) => sum + lvl.questions.length, 0);
+            },
+
+            getMaxLevelId() {
+                const levels = this.getActiveLevels();
+                return levels.length > 0 ? levels[levels.length - 1].id : 1;
+            },
+
+            getNextLevelId(currentId) {
+                const levels = this.getActiveLevels();
+                const idx = levels.findIndex(l => l.id === currentId);
+                return (idx >= 0 && idx < levels.length - 1) ? levels[idx + 1].id : null;
+            }
+        };
+
+        /* =====================================================================
+           6. GAME STATE & NON-POLLUTING QA PREVIEW PERSISTENCE
+              - Unique per-subject STORAGE_KEY
+              - QA Preview answers stay isolated in qaMasteredConcepts
+           ===================================================================== */
+        const STORAGE_KEY = 'piwakawaka_international_law_v1';
+
+        const GameState = {
+            unlockedLevel: 1,
+            qaUnlockAll: false,
+            masteredConcepts: new Set(),
+            qaMasteredConcepts: new Set(),
+            currentLevelObj: null,
+            currentScreen: 'hub',
+            currentQuestionIndex: 0,
+            questionSolved: false,
+            isAdvancing: false,
+
+            isConceptMastered(conceptNumber) {
+                return this.masteredConcepts.has(conceptNumber) ||
+                    (this.qaUnlockAll && this.qaMasteredConcepts.has(conceptNumber));
+            },
+
+            getActiveMasteredCount() {
+                const activeSet = CurriculumHelper.getActiveConceptSet();
+                let count = 0;
+                activeSet.forEach(num => {
+                    if (this.masteredConcepts.has(num)) count++;
+                });
+                return count;
+            },
+
+            load() {
+                try {
+                    const raw = window.localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return;
+                    const parsed = JSON.parse(raw);
+                    if (!parsed || typeof parsed !== 'object') return;
+                    const maxPossibleLevel = allLevelsData.reduce((m, l) => Math.max(m, l.id), 1);
+                    if (Number.isInteger(parsed.unlockedLevel) && parsed.unlockedLevel >= 1 && parsed.unlockedLevel <= maxPossibleLevel) {
+                        this.unlockedLevel = parsed.unlockedLevel;
+                    }
+                    const validConcepts = CurriculumHelper.getAllConceptSet();
+                    if (Array.isArray(parsed.masteredConcepts)) {
+                        this.masteredConcepts = new Set(
+                            parsed.masteredConcepts.filter(n => validConcepts.has(n))
+                        );
+                    }
+                } catch (err) {
+                    // Storage may be restricted in sandboxed iFrames; fail gracefully
+                }
+            },
+
+            save() {
+                // Hard guard: never overwrite real learner progress while QA Preview Mode is active
+                if (this.qaUnlockAll) return;
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                        unlockedLevel: this.unlockedLevel,
+                        masteredConcepts: Array.from(this.masteredConcepts)
+                    }));
+                } catch (err) {
+                    // Ignore quota or sandboxed storage errors gracefully
+                }
+            },
+
+            reset() {
+                this.unlockedLevel = 1;
+                this.qaUnlockAll = false;
+                this.masteredConcepts.clear();
+                this.qaMasteredConcepts.clear();
+                this.save();
+            }
+        };
+
+        /* =====================================================================
+           7. DECOUPLED TONE.JS SOUND MANAGER (SFX Default ON, Music Default OFF)
+           ===================================================================== */
+        const SoundManager = {
+            isSfxEnabled: true,
+            isMusicPlaying: false,
+            initialized: false,
+            bgMusic: null,
+            bgParts: [],
+            uiSynth: null,
+            fxSynth: null,
+            errorSynth: null,
+
+            async ensureReady() {
+                if (typeof Tone === 'undefined') return false;
+                try {
+                    if (Tone.context && Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!this.initialized) {
+                        this.initSynths();
+                    }
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            },
+
+            initSynths() {
+                try {
+                    this.uiSynth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.08, sustain: 0, release: 0.08 }
+                    }).toDestination();
+                    this.uiSynth.volume.value = -14;
+
+                    this.fxSynth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.03, decay: 0.25, sustain: 0.18, release: 0.8 }
+                    }).toDestination();
+                    this.fxSynth.volume.value = -10;
+
+                    this.errorSynth = new Tone.MembraneSynth({
+                        pitchDecay: 0.05,
+                        octaves: 1.8,
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.22, sustain: 0, release: 0.18 }
+                    }).toDestination();
+                    this.errorSynth.volume.value = -11;
+
+                    this.bgMusic = new Tone.Synth({
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.18, decay: 0.3, sustain: 0.15, release: 0.9 }
+                    }).toDestination();
+                    this.bgMusic.volume.value = -26;
+
+                    const melodies = [
+                        [{ time: '0:0:0', note: 'C4', dur: '4n' }, { time: '0:1:0', note: 'E4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }],
+                        [{ time: '0:0:0', note: 'F4', dur: '4n' }, { time: '0:1:0', note: 'A4', dur: '4n' }, { time: '0:2:0', note: 'G4', dur: '2n' }]
+                    ];
+
+                    this.bgParts = melodies.map(mel => {
+                        const part = new Tone.Part((time, val) => {
+                            try { this.bgMusic.triggerAttackRelease(val.note, val.dur, time); } catch (_) {}
+                        }, mel);
+                        part.loop = true;
+                        part.loopEnd = '1m';
+                        return part;
+                    });
+
+                    Tone.Transport.loop = true;
+                    Tone.Transport.loopEnd = '8m';
+                    this.bgParts[0].start('0m').stop('4m');
+                    this.bgParts[1].start('4m').stop('8m');
+                    Tone.Transport.bpm.value = 94;
+                    this.initialized = true;
+                } catch (err) {
+                    this.initialized = false;
+                }
+            },
+
+            async playClick() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.uiSynth.triggerAttackRelease('A5', '32n'); } catch (_) {}
+            },
+
+            async playSuccess() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try {
+                    const now = Tone.now();
+                    this.fxSynth.triggerAttackRelease(['C4', 'E4', 'G4', 'C5'], '8n', now);
+                } catch (_) {}
+            },
+
+            async playError() {
+                if (!this.isSfxEnabled) return;
+                if (!(await this.ensureReady())) return;
+                try { this.errorSynth.triggerAttackRelease('D2', '8n'); } catch (_) {}
+            },
+
+            toggleSfx() {
+                this.isSfxEnabled = !this.isSfxEnabled;
+                const btn = document.getElementById('btn-sfx');
+                if (btn) {
+                    btn.textContent = this.isSfxEnabled ? '🔔' : '🔕';
+                    btn.title = this.isSfxEnabled ? 'Sound Effects: ON' : 'Sound Effects: OFF';
+                    btn.setAttribute('aria-pressed', String(this.isSfxEnabled));
+                    btn.classList.toggle('bg-emerald-700', this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-emerald-600', this.isSfxEnabled);
+                    btn.classList.toggle('bg-slate-500', !this.isSfxEnabled);
+                    btn.classList.toggle('hover:bg-slate-600', !this.isSfxEnabled);
+                }
+                if (this.isSfxEnabled) this.playClick();
+            },
+
+            async toggleMusic() {
+                if (!(await this.ensureReady())) return;
+                const btn = document.getElementById('btn-music');
+                try {
+                    if (this.isMusicPlaying) {
+                        Tone.Transport.pause();
+                        this.isMusicPlaying = false;
+                    } else {
+                        Tone.Transport.start();
+                        this.isMusicPlaying = true;
+                    }
+                    if (btn) {
+                        btn.title = this.isMusicPlaying ? 'Background Music: ON' : 'Background Music: OFF';
+                        btn.setAttribute('aria-pressed', String(this.isMusicPlaying));
+                        btn.classList.toggle('bg-teal-700', this.isMusicPlaying);
+                        btn.classList.toggle('bg-slate-500', !this.isMusicPlaying);
+                    }
+                } catch (_) {}
+            }
+        };
+
+        /* =====================================================================
+           8. RESPECTFUL SINGLE-VOICE STORYTIME AUDIO ENGINE (Ages 4-6)
+              - Female ranking: en-NZ -> en-AU -> en-GB -> en-US
+              - Pruned & International-Law-calibrated Unicode englishSpokenMap
+              - Case-sensitive acronym matching (UN, ICJ, WTO, WHO, AI, ISO, PQC, C2PA, etc.)
+              - First-pointer iOS Safari speech priming + mobile chunkWatchdog
+              - Unified toggleSpeak() (tap once to play, tap again to stop)
+           ===================================================================== */
+        const SpeechEngine = {
+            modes: [
+                { rate: 0.76, pauseMs: 420, label: 'Slow', icon: '🐢', title: 'Voice Speed: Storytime Slow (Best for Ages 4-6)' },
+                { rate: 0.68, pauseMs: 520, label: 'Extra', icon: '🐌', title: 'Voice Speed: Extra Gentle' },
+                { rate: 0.86, pauseMs: 300, label: 'Normal', icon: '🐇', title: 'Voice Speed: Relaxed Normal' }
+            ],
+            modeIndex: 0,
+            voices: [],
+            selectedVoice: null,
+            userLockedVoice: false,
+            isPrimed: false,
+            isSpeaking: false,
+            activeTargetEl: null,
+            sessionId: 0,
+            chunkTimer: null,
+            chunkWatchdog: null,
+            activeUtterance: null,
+
+            // Pruned, International-Law-calibrated Te Reo Māori + global legal acronym lexicon
+            englishSpokenMap: {
+                'Te Tiriti o Waitangi': 'the Treaty of Waitangi',
+                'Tino pai rawa atu': 'Fantastic work',
+                'Tino Pai Rawa Atu': 'Fantastic work',
+                'Te Mana Raraunga': 'Maori Data Sovereignty',
+                'Te Mātaiaho': 'the New Zealand curriculum',
+                'Te Whāriki': 'the early learning curriculum',
+                'Kaitiakitanga': 'caring guardianship',
+                'Manaakitanga': 'warm kindness and care',
+                'Pīwakawaka': 'Fantail',
+                'Aotearoa': 'New Zealand',
+                'Tamariki': 'children',
+                'Kaitiaki': 'guardians',
+                'Taonga': 'treasures',
+                'Kaiako': 'teacher',
+                'Whānau': 'family',
+                'Māori': 'Maori',
+                'Kura': 'school',
+                'Kia ora': 'Hello',
+                'Ka pai': 'Great job',
+                'Tino pai': 'Awesome job',
+                'Kākāpō': 'night parrot',
+                'Takahē': 'Takahe bird',
+                'Kererū': 'wood pigeon',
+                'Kekeno': 'fur seal',
+                'Whio': 'blue duck',
+                'Ruru': 'morepork owl',
+                'Tūī': 'Tui bird',
+                'UNCITRAL': 'U N trade law',
+                'UNCLOS': 'U N sea law',
+                'UNDRIP': 'U N Indigenous rights',
+                'BBNJ': 'High Seas',
+                'C2PA': 'C 2 P A',
+                'OECD': 'O E C D',
+                'WIPO': 'W I P O',
+                'CRPD': 'C R P D',
+                'ISDS': 'I S D S',
+                'DEPA': 'D E P A',
+                'WTO': 'W T O',
+                'WHO': 'W H O',
+                'ILO': 'I L O',
+                'ICJ': 'I C J',
+                'IHL': 'I H L',
+                'ICL': 'I C L',
+                'ISO': 'I S O',
+                'PQC': 'P Q C',
+                'DPI': 'D P I',
+                'ODR': 'O D R',
+                'IDs': 'I Ds',
+                'UN': 'U N',
+                'AI': 'A I',
+                'EU': 'E U'
+            },
+
+            get pacing() {
+                return this.modes[this.modeIndex];
+            },
+
+            cyclePacing() {
+                this.modeIndex = (this.modeIndex + 1) % this.modes.length;
+                return this.pacing;
+            },
+
+            // Warmly unlocks iOS Safari SpeechSynthesis on the very first user tap without stalling Chromium
+            primeForIOS() {
+                if (this.isPrimed || !('speechSynthesis' in window)) return;
+                this.isPrimed = true;
+                try {
+                    if (this.isSpeaking || window.speechSynthesis.speaking || window.speechSynthesis.pending) return;
+                    const primer = new SpeechSynthesisUtterance(' ');
+                    primer.volume = 0;
+                    primer.rate = 10;
+                    window.speechSynthesis.speak(primer);
+                } catch (_) {}
+            },
+
+            // Score voices: strictly prioritise warm female en-NZ -> en-AU -> en-GB -> en-US
+            scoreVoice(voice) {
+                const lang = (voice.lang || '').replace('_', '-').toLowerCase();
+                if (!lang.startsWith('en')) return -100;
+
+                const name = (voice.name || '').toLowerCase();
+                const maleHints = [
+                    'gordon', 'daniel', 'mitchell', 'david', 'mark', 'george', 'alex', 'fred',
+                    'aaron', 'arthur', 'james', 'william', 'ryan', 'liam', 'oliver', 'thomas',
+                    'guy', 'christopher', 'eric', 'roger', 'steffan', 'rishi', 'male', 'man'
+                ];
+                const femaleHints = [
+                    'molly', 'aria', 'samantha', 'karen', 'catherine', 'natasha', 'hayley',
+                    'hazel', 'sonia', 'libby', 'martha', 'serena', 'kate', 'moira', 'jenny',
+                    'ava', 'allison', 'fiona', 'victoria', 'female', 'woman'
+                ];
+
+                let score = 0;
+                if (lang === 'en-nz') score += 400;
+                else if (lang === 'en-au') score += 300;
+                else if (lang === 'en-gb') score += 200;
+                else if (lang === 'en-us') score += 100;
+                else score += 50;
+
+                if (femaleHints.some(h => name.includes(h))) score += 45;
+                if (maleHints.some(h => name.includes(h))) score -= 180;
+                if (name.includes('natural') || name.includes('google')) score += 15;
+                return score;
+            },
+
+            loadVoices() {
+                if (!('speechSynthesis' in window)) return;
+                const rawVoices = window.speechSynthesis.getVoices() || [];
+                const enVoices = rawVoices.filter(v => (v.lang || '').toLowerCase().startsWith('en'));
+                enVoices.sort((a, b) => this.scoreVoice(b) - this.scoreVoice(a));
+                this.voices = enVoices;
+
+                if (!this.userLockedVoice && enVoices.length > 0) {
+                    this.selectedVoice = enVoices[0];
+                }
+                this.populateVoiceSelector();
+            },
+
+            populateVoiceSelector() {
+                const select = document.getElementById('voice-selector');
+                if (!select) return;
+                select.textContent = '';
+
+                if (this.voices.length === 0) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Default Browser Voice (Loading...)';
+                    select.appendChild(opt);
+                    return;
+                }
+
+                this.voices.forEach((voice, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = voice.voiceURI;
+                    const recTag = idx === 0 ? ' ★ Recommended' : '';
+                    opt.textContent = `${voice.name} (${voice.lang})${recTag}`;
+                    if (this.selectedVoice && voice.voiceURI === this.selectedVoice.voiceURI) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            },
+
+            sanitizeForSpeech(text) {
+                if (!text) return '';
+                let safe = String(text);
+
+                // Sort keys longest-first so multi-word phrases replace cleanly before shorter keys
+                const sortedKeys = Object.keys(this.englishSpokenMap).sort((a, b) => b.length - a.length);
+                for (const key of sortedKeys) {
+                    const replacement = this.englishSpokenMap[key];
+                    const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    // Acronym keys (UN, ICJ, WTO, WHO, AI, ISO, PQC, C2PA, IDs, etc.) match case-sensitively
+                    const isAcronym = /^[A-Z0-9]{2,8}s?$/.test(key);
+                    const flags = isAcronym ? 'gu' : 'giu';
+                    const fallbackFlags = isAcronym ? 'g' : 'gi';
+                    try {
+                        const re = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])(${escaped})(?![\\p{L}\\p{M}\\p{N}])`, flags);
+                        safe = safe.replace(re, replacement);
+                    } catch (_) {
+                        const fallbackRe = new RegExp(`(^|[^a-zA-ZāēīōūĀĒĪŌŪ0-9])(${escaped})(?=[^a-zA-ZāēīōūĀĒĪŌŪ0-9]|$)`, fallbackFlags);
+                        safe = safe.replace(fallbackRe, `$1${replacement}`);
+                    }
+                }
+
+                // Strip emojis so TTS does not read pictographs awkwardly
+                try {
+                    safe = safe.replace(/\p{Extended_Pictographic}/gu, ' ');
+                } catch (_) {}
+
+                // Strip decorative wrapping single quotes while preserving contractions
+                safe = safe.replace(/(^|[^a-zA-ZāēīōūĀĒĪŌŪ])'([^']+)'(?=[^a-zA-ZāēīōūĀĒĪŌŪ]|$)/g, '$1$2');
+
+                // Strip decorative double quotes so words flow smoothly
+                safe = safe.replace(/"([^"]+)"/g, '$1');
+
+                // Convert numeric ranges (e.g., 4–6, 2026–2031) into natural spoken phrasing
+                safe = safe.replace(/(\d)\s*[–-]\s*(\d)/g, '$1 to $2');
+
+                // Normalise parenthetical notes and dashes into natural breathing pauses
+                safe = safe.replace(/\s*\(([^)]+)\)/g, ', $1,');
+                safe = safe.replace(/\s*[—–]\s*/g, ', ');
+
+                // Smooth compound terms for warm Storytime prosody
+                safe = safe.replace(/\b(promise-books?|polka-dots?|long-time|super-important|super-powerful|super-smart|super-fast|far-away|mud-pie|trick-free|money-or-trade|cross-border|under-sea|far-out|wind-up|upside-down|face-scanning|safe-haven|brand-new|supply-chain|e-books?|clean-water|border-crossing|piggy-bank|paper-free|tree-saving|real-world|hide-and-seek|storm-pause|climate-resilient|no-harm|two-thirds|deep-sea|roller-coasters?|roller-skate|high-risk|human-friendly|human-guided|extra-strong|A I-made|make-believe|fairy-tales?|puzzle-matching|sky-eyes?|ice-cream|tap-dance|knowledge-holders?|future-safe|world-peacemaker)\b/gi, m => m.replace(/-/g, ' '));
+
+                // Article cleanup after translation
+                safe = safe
+                    .replace(/\b(the)\s+\1\b/gi, '$1')
+                    .replace(/\ba\s+an\b/gi, 'an')
+                    .replace(/\ban\s+a\b/gi, 'a')
+                    .replace(/\ba\s+(hour|idea|open|A I|I C J|I L O|I H L|I C L|I S O|O E C D|I S D S|O D R|E U)\b/gi, 'an $1')
+                    .replace(/\s+/g, ' ')
+                    .trim();
+
+                return safe;
+            },
+
+            clearHighlights() {
+                document.querySelectorAll('.tts-active').forEach(el => el.classList.remove('tts-active'));
+            },
+
+            stop() {
+                this.sessionId++;
+                this.isSpeaking = false;
+                this.activeTargetEl = null;
+                if (this.chunkTimer) {
+                    window.clearTimeout(this.chunkTimer);
+                    this.chunkTimer = null;
+                }
+                if (this.chunkWatchdog) {
+                    window.clearTimeout(this.chunkWatchdog);
+                    this.chunkWatchdog = null;
+                }
+                if ('speechSynthesis' in window) {
+                    try { window.speechSynthesis.cancel(); } catch (_) {}
+                }
+                this.clearHighlights();
+                this.activeUtterance = null;
+            },
+
+            // Tap once to listen; tap the same element while speaking to stop cleanly
+            toggleSpeak(text, highlightEl = null, onEndCallback = null) {
+                if (this.isSpeaking && highlightEl && this.activeTargetEl === highlightEl) {
+                    this.stop();
+                    return;
+                }
+                this.speak(text, highlightEl, onEndCallback);
+            },
+
+            speak(text, highlightEl = null, onEndCallback = null) {
+                if (!('speechSynthesis' in window)) {
+                    if (typeof onEndCallback === 'function') TimerManager.schedule(onEndCallback, 400);
+                    return;
+                }
+
+                this.stop();
+                const currentSession = this.sessionId;
+                this.isSpeaking = true;
+                this.activeTargetEl = highlightEl;
+
+                this.chunkTimer = window.setTimeout(() => {
+                    if (currentSession !== this.sessionId) return;
+                    if (!this.selectedVoice) this.loadVoices();
+
+                    try {
+                        if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+                    } catch (_) {}
+
+                    const cleanText = this.sanitizeForSpeech(text);
+                    if (!cleanText) {
+                        this.stop();
+                        return;
+                    }
+
+                    const rawChunks = cleanText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [cleanText];
+                    const chunks = rawChunks.map(c => c.trim()).filter(Boolean);
+                    const pacing = this.pacing;
+                    let idx = 0;
+
+                    const finish = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        this.isSpeaking = false;
+                        this.activeTargetEl = null;
+                        this.clearHighlights();
+                        this.activeUtterance = null;
+                        if (typeof onEndCallback === 'function') onEndCallback();
+                    };
+
+                    const nextChunk = () => {
+                        if (currentSession !== this.sessionId) return;
+                        if (this.chunkWatchdog) {
+                            window.clearTimeout(this.chunkWatchdog);
+                            this.chunkWatchdog = null;
+                        }
+                        if (idx >= chunks.length) {
+                            finish();
+                            return;
+                        }
+
+                        const chunkText = chunks[idx];
+                        const utt = new SpeechSynthesisUtterance(chunkText);
+                        this.activeUtterance = utt;
+                        if (this.selectedVoice) utt.voice = this.selectedVoice;
+                        utt.rate = pacing.rate;
+                        utt.pitch = 1.03;
+
+                        let chunkDone = false;
+                        const advanceChunk = () => {
+                            if (chunkDone || currentSession !== this.sessionId) return;
+                            chunkDone = true;
+                            if (this.chunkWatchdog) {
+                                window.clearTimeout(this.chunkWatchdog);
+                                this.chunkWatchdog = null;
+                            }
+                            idx++;
+                            if (idx < chunks.length) {
+                                this.chunkTimer = window.setTimeout(nextChunk, pacing.pauseMs);
+                            } else {
+                                finish();
+                            }
+                        };
+
+                        if (highlightEl && idx === 0) {
+                            utt.onstart = () => {
+                                if (currentSession === this.sessionId) highlightEl.classList.add('tts-active');
+                            };
+                        }
+
+                        utt.onend = advanceChunk;
+                        utt.onerror = () => {
+                            if (currentSession !== this.sessionId) return;
+                            finish();
+                        };
+
+                        // Mobile Chrome/Safari watchdog: recovers cleanly if browser silently drops onend
+                        const wordCount = Math.max(1, chunkText.split(/\s+/).length);
+                        const watchdogMs = Math.max(3200, Math.round((wordCount * 650) / pacing.rate) + 1500);
+                        this.chunkWatchdog = window.setTimeout(advanceChunk, watchdogMs);
+
+                        try {
+                            window.speechSynthesis.speak(utt);
+                        } catch (_) {
+                            finish();
+                        }
+                    };
+
+                    nextChunk();
+                }, 45);
+            }
+        };
+
+        /* =====================================================================
+           9. DOM HELPERS (Zero dynamic innerHTML: strictly textContent & cloneNode)
+           ===================================================================== */
+        function mountTemplate(targetEl, templateId) {
+            if (!targetEl) return;
+            targetEl.textContent = '';
+            const tpl = document.getElementById(templateId);
+            if (tpl && tpl.content) {
+                targetEl.appendChild(tpl.content.cloneNode(true));
+            }
+        }
+
+        function clearConfetti() {
+            document.querySelectorAll('.particle').forEach(el => el.remove());
+        }
+
+        function burstWorldConfetti(x, y) {
+            // Respect reduced-motion preference
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+            const symbols = ['🌍', '⭐', '🕊️', '⚖️', '📜', '💚', '🌟'];
+            for (let i = 0; i < 24; i++) {
+                const particle = document.createElement('div');
+                particle.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.className = 'particle drop-shadow-md';
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 75 + Math.random() * 145;
+                particle.style.setProperty('--tx', `calc(-50% + ${Math.cos(angle) * velocity}px)`);
+                particle.style.setProperty('--ty', `calc(-50% + ${Math.sin(angle) * velocity}px)`);
+                particle.style.setProperty('--rot', `${Math.random() * 360}deg`);
+
+                // Remove reliably on animationend with an independent fallback
+                particle.addEventListener('animationend', () => particle.remove(), { once: true });
+                document.body.appendChild(particle);
+                window.setTimeout(() => { if (particle.isConnected) particle.remove(); }, 1100);
+            }
+        }
+
+        /* =====================================================================
+           10. SCREEN ISOLATION, HUB RENDERING & NON-POLLUTING QA UNLOCK CONTROLS
+           ===================================================================== */
+        function setActiveScreen(screenName) {
+            const hubEl = document.getElementById('screen-hub');
+            const levelEl = document.getElementById('screen-level');
+            const isHub = screenName === 'hub';
+
+            if (hubEl) {
+                hubEl.setAttribute('aria-hidden', String(!isHub));
+                hubEl.inert = !isHub;
+            }
+            if (levelEl) {
+                levelEl.setAttribute('aria-hidden', String(isHub));
+                levelEl.inert = isHub;
+            }
+        }
+
+        function updateQaUI() {
+            const qaBtn = document.getElementById('btn-qa-unlock');
+            if (qaBtn) {
+                qaBtn.textContent = GameState.qaUnlockAll ? '🔓 QA: Unlock All (ON)' : '🔓 QA: Unlock All (OFF)';
+                qaBtn.setAttribute('aria-pressed', String(GameState.qaUnlockAll));
+                qaBtn.classList.toggle('bg-amber-700', GameState.qaUnlockAll);
+                qaBtn.classList.toggle('hover:bg-amber-600', GameState.qaUnlockAll);
+                qaBtn.classList.toggle('bg-indigo-700', !GameState.qaUnlockAll);
+                qaBtn.classList.toggle('hover:bg-indigo-600', !GameState.qaUnlockAll);
+            }
+
+            const hubQaBanner = document.getElementById('hub-qa-banner');
+            if (hubQaBanner) hubQaBanner.classList.toggle('hidden', !GameState.qaUnlockAll);
+
+            const levelQaBanner = document.getElementById('level-qa-banner');
+            if (levelQaBanner) levelQaBanner.classList.toggle('hidden', !GameState.qaUnlockAll);
+        }
+
+        function renderHub() {
+            const activeLevels = CurriculumHelper.getActiveLevels();
+            const totalConcepts = CurriculumHelper.getTotalActiveConcepts();
+            const masteredCount = GameState.getActiveMasteredCount();
+
+            const modeTag = document.getElementById('hub-mode-tag');
+            if (modeTag) {
+                modeTag.textContent = `🌍 Core ${totalConcepts} • Ages 4–6 International Law (2026–2031)`;
+            }
+
+            const masteryPill = document.getElementById('hub-mastery-pill');
+            if (masteryPill) {
+                masteryPill.textContent = `⭐ ${masteredCount} / ${totalConcepts} Concepts Mastered`;
+            }
+
+            updateQaUI();
+
+            const container = document.getElementById('map-nodes');
+            if (!container) return;
+            container.textContent = '';
+
+            activeLevels.forEach(level => {
+                const isLocked = !GameState.qaUnlockAll && level.id > GameState.unlockedLevel;
+                const masteredInLevel = level.questions.filter(q => GameState.masteredConcepts.has(q.conceptNumber)).length;
+                const isComplete = masteredInLevel === level.questions.length;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                if (isLocked) btn.disabled = true; // WCAG keyboard & screen-reader lock hygiene
+                btn.className = `game-btn p-4 sm:p-6 rounded-3xl border-4 border-white text-left flex items-center gap-3.5 sm:gap-5 w-full ${
+                    isLocked
+                        ? 'bg-slate-200 level-locked text-slate-500'
+                        : isComplete
+                            ? 'bg-emerald-50 hover:bg-emerald-100/90 shadow-lg ring-2 ring-emerald-300'
+                            : 'bg-white hover:bg-emerald-50/70 shadow-lg'
+                }`;
+
+                const iconDiv = document.createElement('div');
+                iconDiv.className = 'text-4xl sm:text-5xl drop-shadow-sm shrink-0';
+                iconDiv.textContent = isLocked ? '🔒' : level.icon;
+
+                const infoDiv = document.createElement('div');
+                infoDiv.className = 'flex-1 min-w-0';
+
+                const titleRow = document.createElement('div');
+                titleRow.className = 'flex items-center justify-between gap-2';
+
+                const titleEl = document.createElement('div');
+                titleEl.className = 'text-lg sm:text-2xl text-slate-800 truncate serif-heading';
+                titleEl.textContent = level.title;
+
+                const starBadge = document.createElement('span');
+                starBadge.className = `text-xs font-extrabold px-2.5 py-0.5 rounded-full shrink-0 ${
+                    isComplete ? 'bg-amber-200 text-amber-950' : 'bg-slate-100 text-slate-700'
+                }`;
+                starBadge.textContent = `${masteredInLevel}/${level.questions.length} ⭐`;
+
+                titleRow.appendChild(titleEl);
+                titleRow.appendChild(starBadge);
+
+                const subEl = document.createElement('div');
+                subEl.className = `text-xs sm:text-sm font-extrabold uppercase tracking-wide mt-1 truncate ${
+                    isLocked ? 'text-slate-500' : 'text-emerald-800'
+                }`;
+                subEl.textContent = isLocked ? 'Complete previous level to unlock' : level.subject;
+
+                infoDiv.appendChild(titleRow);
+                infoDiv.appendChild(subEl);
+
+                btn.appendChild(iconDiv);
+                btn.appendChild(infoDiv);
+
+                if (!isLocked) {
+                    btn.addEventListener('click', () => loadLevel(level, false));
+                }
+                container.appendChild(btn);
+            });
+        }
+
+        /* =====================================================================
+           11. LEVEL PLAY SCREEN & MASTERY-DRIVEN STAR RENDERER
+           ===================================================================== */
+        function renderLevelStars(level) {
+            const progressContainer = document.getElementById('level-progress');
+            if (!progressContainer) return;
+            progressContainer.textContent = '';
+
+            level.questions.forEach(q => {
+                const isMastered = GameState.isConceptMastered(q.conceptNumber);
+                const star = document.createElement('span');
+                star.textContent = '⭐';
+                star.className = `text-xs sm:text-xl leading-none ${
+                    isMastered ? 'star-filled text-amber-400' : 'star-empty text-slate-300'
+                }`;
+                star.setAttribute('aria-label', isMastered ? 'Mastered' : 'Not yet mastered');
+                progressContainer.appendChild(star);
+            });
+        }
+
+        function loadLevel(level, isNextQuestion = false) {
+            if (!isNextQuestion && GameState.currentScreen === 'level') return;
+            TimerManager.clearAll();
+            clearConfetti();
+            SpeechEngine.stop();
+
+            GameState.currentLevelObj = level;
+            GameState.currentScreen = 'level';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+
+            updateQaUI();
+
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = false;
+
+            if (!isNextQuestion) {
+                GameState.currentQuestionIndex = 0;
+                document.getElementById('screen-hub').classList.replace('slide-in-right', 'slide-out-left');
+                document.getElementById('screen-level').classList.replace('slide-out-right', 'slide-in-right');
+                setActiveScreen('level');
+            }
+
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+
+            // Mastery-driven stars (never prematurely lit)
+            renderLevelStars(level);
+
+            // Concept visibility pill for parents & kaiako
+            const badge = document.getElementById('concept-badge');
+            if (badge) {
+                badge.textContent = `Concept #${currentQ.conceptNumber} • ${currentQ.conceptName}`;
+            }
+
+            // Prompt, visual icon, and native wildlife SVG host
+            document.getElementById('level-instruction').textContent = currentQ.instruction;
+            document.getElementById('level-visual').textContent = currentQ.visualEmoji;
+
+            const charEl = document.getElementById('level-character');
+            mountTemplate(charEl, level.characterId);
+            charEl.className = 'animate-float transform origin-bottom filter drop-shadow-xl';
+
+            // Reset feedback banners
+            const hintBanner = document.getElementById('feedback-hint-banner');
+            if (hintBanner) hintBanner.classList.add('hidden');
+            const celebPanel = document.getElementById('celebration-panel');
+            if (celebPanel) celebPanel.classList.add('hidden');
+
+            // Render 3 Fisher-Yates shuffled tactile pastel cards
+            const optionsContainer = document.getElementById('level-options');
+            optionsContainer.textContent = '';
+
+            const pastelPalettes = [
+                'bg-emerald-50 border-emerald-300 text-emerald-950',
+                'bg-sky-50 border-sky-300 text-sky-950',
+                'bg-amber-50 border-amber-300 text-amber-950'
+            ];
+
+            const shuffledOptions = shuffleArray(currentQ.options);
+
+            shuffledOptions.forEach((optText, idx) => {
+                const row = document.createElement('div');
+                row.className = 'flex items-stretch gap-2 sm:gap-3 w-full';
+
+                const baseClass = `option-answer-btn game-btn ${pastelPalettes[idx % pastelPalettes.length]} hover:brightness-95 font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center`;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = baseClass;
+                btn.dataset.baseClass = baseClass;
+                btn.dataset.cooldown = 'false';
+                btn.dataset.silentClick = 'true';
+
+                const labelSpan = document.createElement('span');
+                labelSpan.textContent = optText;
+                btn.appendChild(labelSpan);
+
+                btn.addEventListener('click', () => handleAnswerSelection(optText, level, btn));
+
+                const ttsBtn = document.createElement('button');
+                ttsBtn.type = 'button';
+                ttsBtn.dataset.silentClick = 'true';
+                ttsBtn.className = 'option-tts-btn game-btn bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-950 rounded-3xl border-4 px-3.5 sm:px-5 flex items-center justify-center text-xl sm:text-3xl shadow-md shrink-0';
+                ttsBtn.title = 'Listen to this choice';
+                ttsBtn.setAttribute('aria-label', 'Listen to choice: ' + optText);
+                ttsBtn.textContent = '🔊';
+                ttsBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    if (GameState.questionSolved) return;
+                    SpeechEngine.toggleSpeak(optText, btn);
+                });
+
+                row.appendChild(btn);
+                row.appendChild(ttsBtn);
+                optionsContainer.appendChild(row);
+            });
+
+            const playArea = document.getElementById('level-playarea');
+            if (playArea) playArea.scrollTop = 0;
+
+            // Keep keyboard & screen-reader focus cleanly anchored on the new prompt bubble
+            const instructionBox = document.getElementById('instruction-box');
+            if (instructionBox) {
+                try { instructionBox.focus({ preventScroll: true }); } catch (_) {}
+            }
+
+            // Read the prompt aloud automatically on load
+            SpeechEngine.speak(currentQ.instruction, instructionBox);
+        }
+
+        /* =====================================================================
+           12. ANSWER VALIDATION (Double-Tap Protected + Dynamic Mastery + Next!)
+           ===================================================================== */
+        function handleAnswerSelection(selectedText, level, btnElement) {
+            if (GameState.questionSolved) return;
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+            const isLastInLevel = GameState.currentQuestionIndex === level.questions.length - 1;
+            const maxLevelId = CurriculumHelper.getMaxLevelId();
+
+            if (selectedText === currentQ.correctAnswer) {
+                GameState.questionSolved = true;
+
+                // Record mastery cleanly: isolated during QA Preview Mode, persisted during live learner play
+                if (GameState.qaUnlockAll) {
+                    GameState.qaMasteredConcepts.add(currentQ.conceptNumber);
+                } else {
+                    GameState.masteredConcepts.add(currentQ.conceptNumber);
+                    const nextLevelId = CurriculumHelper.getNextLevelId(level.id);
+                    if (isLastInLevel && nextLevelId && GameState.unlockedLevel === level.id) {
+                        GameState.unlockedLevel = nextLevelId;
+                    }
+                    GameState.save();
+                }
+                renderLevelStars(level);
+
+                SoundManager.playSuccess();
+
+                // Lock option buttons cleanly and clear any lingering rose-red wrong-tap flashes
+                const optionsContainer = document.getElementById('level-options');
+                optionsContainer.querySelectorAll('.option-answer-btn').forEach(el => {
+                    el.disabled = true;
+                    if (el !== btnElement && el.dataset.baseClass) {
+                        el.className = el.dataset.baseClass;
+                        el.dataset.cooldown = 'false';
+                    }
+                });
+                optionsContainer.querySelectorAll('.option-tts-btn').forEach(el => {
+                    el.disabled = true;
+                });
+
+                // Highlight winning card in celebratory emerald (high contrast emerald-700)
+                btnElement.className = 'option-answer-btn game-btn bg-emerald-700 border-emerald-800 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-2xl text-center scale-[1.02]';
+
+                // Hide any previous retry hint
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                if (hintBanner) hintBanner.classList.add('hidden');
+
+                // Burst themed confetti from button centre
+                const rect = btnElement.getBoundingClientRect();
+                burstWorldConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                // Make native wildlife friend bounce joyfully
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float', 'error-shake');
+                    charEl.classList.add('animate-bounce-fast');
+                }
+
+                // Reveal inline Celebration Banner & Big Tactile "Next Discovery!" Button
+                const celebPanel = document.getElementById('celebration-panel');
+                const celebMsg = document.getElementById('celebration-msg');
+                const nextBtn = document.getElementById('btn-next-question');
+
+                if (celebMsg) celebMsg.textContent = currentQ.successMsg;
+                if (nextBtn) {
+                    nextBtn.textContent = isLastInLevel
+                        ? (level.id === maxLevelId ? 'Grand Finale! 👑' : 'Finish Level! 🕊️')
+                        : 'Next Discovery! ➡️';
+                }
+                if (celebPanel) {
+                    celebPanel.classList.remove('hidden');
+                    TimerManager.schedule(() => {
+                        // Container-scoped smooth scroll prevents iOS Safari position:fixed viewport jumps
+                        const playArea = document.getElementById('level-playarea');
+                        if (playArea) {
+                            const targetTop = Math.max(0, celebPanel.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }, 120);
+                }
+
+                // Speak the joyful takeaway aloud
+                SpeechEngine.speak(currentQ.successMsg, celebPanel);
+            } else {
+                // Double-tap wrong-answer protection using dataset.baseClass & dataset.cooldown
+                if (btnElement.dataset.cooldown === 'true') return;
+                btnElement.dataset.cooldown = 'true';
+
+                SoundManager.playError();
+
+                btnElement.className = 'option-answer-btn game-btn bg-rose-600 border-rose-700 text-white font-extrabold text-base sm:text-2xl py-3.5 px-4 sm:py-5 sm:px-7 rounded-3xl border-4 flex-1 min-h-[74px] sm:min-h-[88px] whitespace-normal break-words leading-snug flex items-center justify-center shadow-md text-center';
+
+                TimerManager.schedule(() => {
+                    if (!GameState.questionSolved && btnElement.dataset.baseClass) {
+                        btnElement.className = btnElement.dataset.baseClass;
+                    }
+                    btnElement.dataset.cooldown = 'false';
+                }, 650);
+
+                // Gentle wobble on bird host
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float');
+                    void charEl.offsetWidth;
+                    charEl.classList.add('error-shake');
+                    TimerManager.schedule(() => {
+                        if (!GameState.questionSolved) {
+                            charEl.classList.remove('error-shake');
+                            charEl.classList.add('animate-float');
+                        }
+                    }, 440);
+                }
+
+                // Show gentle encouraging retry hint banner + speak clue
+                const hintBanner = document.getElementById('feedback-hint-banner');
+                const hintText = document.getElementById('feedback-hint-text');
+                if (hintText) hintText.textContent = currentQ.hint;
+                if (hintBanner) {
+                    hintBanner.classList.remove('hidden');
+                    // Reveal hint banner smoothly if child scrolled down to Option 3 on a narrow smartphone
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea && hintBanner.offsetTop < playArea.scrollTop + 12) {
+                        playArea.scrollTo({ top: Math.max(0, hintBanner.offsetTop - 16), behavior: 'smooth' });
+                    }
+                }
+
+                SpeechEngine.speak(currentQ.hint, hintBanner);
+            }
+        }
+
+        function advanceAfterRightAnswer() {
+            if (GameState.isAdvancing) return;
+            const level = GameState.currentLevelObj;
+            if (!level) return;
+
+            GameState.isAdvancing = true;
+            const nextBtn = document.getElementById('btn-next-question');
+            if (nextBtn) nextBtn.disabled = true;
+
+            TimerManager.clearAll();
+            SpeechEngine.stop();
+
+            const maxLevelId = CurriculumHelper.getMaxLevelId();
+            const totalConcepts = CurriculumHelper.getTotalActiveConcepts();
+            const qaSuffix = GameState.qaUnlockAll ? ' (QA Preview — saved learner progress unchanged.)' : '';
+
+            if (GameState.currentQuestionIndex < level.questions.length - 1) {
+                GameState.currentQuestionIndex++;
+                loadLevel(level, true);
+            } else if (level.id === maxLevelId) {
+                mountTemplate(document.getElementById('finale-mascot'), 'svg-piwakawaka');
+                const finaleMsg = document.getElementById('finale-msg');
+                if (finaleMsg) {
+                    finaleMsg.textContent = `You mastered all ${totalConcepts} Core Concepts of International Law! You are a kind, curious guardian of peace, fairness, oceans, and future-safe technology!${qaSuffix}`;
+                }
+                ModalManager.open('modal-finale', 'finale-box', 'btn-finale-map');
+                burstWorldConfetti(window.innerWidth / 2, window.innerHeight / 3);
+                SpeechEngine.speak(`Tino pai rawa atu! You mastered all ${totalConcepts} Core Concepts of International Law! You are a kind, curious guardian of peace, fairness, oceans, and future-safe technology!`);
+            } else {
+                document.getElementById('success-title').textContent = `Ka pai! ${level.title} Complete!`;
+                document.getElementById('success-msg').textContent = `You unlocked ${level.questions.length} more world-peacemaker superpowers! Ready for the next International Law adventure?${qaSuffix}`;
+                ModalManager.open('modal-success', 'success-box', 'btn-next-level');
+                SpeechEngine.speak('Ka pai! Level complete! Ready for the next International Law adventure?');
+            }
+        }
+
+        function returnToHub(focusHub = false) {
+            if (GameState.currentScreen === 'hub') return;
+            TimerManager.clearAll();
+            clearConfetti();
+            SpeechEngine.stop();
+            GameState.currentScreen = 'hub';
+            GameState.questionSolved = false;
+            GameState.isAdvancing = false;
+            document.getElementById('screen-level').classList.replace('slide-in-right', 'slide-out-right');
+            document.getElementById('screen-hub').classList.replace('slide-out-left', 'slide-in-right');
+            setActiveScreen('hub');
+            renderHub();
+            const hubScroll = document.getElementById('hub-scroll-area');
+            if (hubScroll) hubScroll.scrollTop = 0;
+            if (focusHub) {
+                const hubBanner = document.getElementById('hub-banner');
+                if (hubBanner) hubBanner.focus();
+            }
+        }
+
+        function closeAllModalsOnEscape() {
+            const resetModal = document.getElementById('modal-reset-confirm');
+            if (resetModal && !resetModal.classList.contains('hidden')) {
+                ModalManager.close('modal-reset-confirm', null, true);
+                return;
+            }
+            const educatorModal = document.getElementById('modal-educator');
+            if (educatorModal && !educatorModal.classList.contains('hidden')) {
+                SpeechEngine.stop();
+                ModalManager.close('modal-educator', 'educator-box', true);
+                return;
+            }
+            const successModal = document.getElementById('modal-success');
+            if (successModal && !successModal.classList.contains('hidden')) {
+                ModalManager.close('modal-success', 'success-box', false);
+                returnToHub(true);
+                return;
+            }
+            const finaleModal = document.getElementById('modal-finale');
+            if (finaleModal && !finaleModal.classList.contains('hidden')) {
+                ModalManager.close('modal-finale', 'finale-box', false);
+                returnToHub(true);
+            }
+        }
+
+        /* =====================================================================
+           13. SINGLE-BOUND EVENT LISTENERS & WINDOW.ONLOAD BOOTSTRAP
+           ===================================================================== */
+        window.onload = function () {
+            GameState.load();
+
+            // Mount Flagship Pīwakawaka on Hub Header
+            mountTemplate(document.getElementById('hub-mascot'), 'svg-piwakawaka');
+
+            // Initialise Respectful Single-Voice Audio Engine + iOS Safari first-tap primer
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.onvoiceschanged = () => SpeechEngine.loadVoices();
+                SpeechEngine.loadVoices();
+                document.addEventListener('pointerdown', () => SpeechEngine.primeForIOS(), { once: true, passive: true });
+            }
+
+            // Global Escape key handler for accessible dialog dismissal
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape') closeAllModalsOnEscape();
+            });
+
+            // Mobile lock-screen & tab-switch audio hygiene (prevents ghost speech or stuck TTS state)
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) {
+                    SpeechEngine.stop();
+                    if (SoundManager.isMusicPlaying && typeof Tone !== 'undefined') {
+                        try {
+                            Tone.Transport.pause();
+                            SoundManager.isMusicPlaying = false;
+                            const musicBtn = document.getElementById('btn-music');
+                            if (musicBtn) {
+                                musicBtn.title = 'Background Music: OFF';
+                                musicBtn.setAttribute('aria-pressed', 'false');
+                                musicBtn.classList.remove('bg-teal-700');
+                                musicBtn.classList.add('bg-slate-500');
+                            }
+                        } catch (_) {}
+                    }
+                }
+            });
+
+            // Navigation buttons
+            document.getElementById('btn-back').addEventListener('click', () => returnToHub(false));
+            document.getElementById('btn-next-question').addEventListener('click', advanceAfterRightAnswer);
+
+            document.getElementById('btn-next-level').addEventListener('click', () => {
+                ModalManager.close('modal-success', 'success-box', false);
+                returnToHub(true);
+            });
+
+            document.getElementById('btn-finale-map').addEventListener('click', () => {
+                ModalManager.close('modal-finale', 'finale-box', false);
+                returnToHub(true);
+            });
+
+            // Single-bound unified SpeechEngine.toggleSpeak() listeners
+            document.getElementById('btn-speech').addEventListener('click', () => {
+                if (GameState.currentScreen === 'hub') {
+                    const hubScroll = document.getElementById('hub-scroll-area');
+                    if (hubScroll && hubScroll.scrollTop > 20) {
+                        hubScroll.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                    SpeechEngine.toggleSpeak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : document.getElementById('instruction-box');
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea) {
+                        if (!GameState.questionSolved && playArea.scrollTop > 20) {
+                            playArea.scrollTo({ top: 0, behavior: 'smooth' });
+                        } else if (GameState.questionSolved && targetEl) {
+                            const targetTop = Math.max(0, targetEl.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }
+                    SpeechEngine.toggleSpeak(textToRead, targetEl);
+                }
+            });
+
+            const instructionBox = document.getElementById('instruction-box');
+            const handleInstructionTap = () => {
+                if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    SpeechEngine.toggleSpeak(q.instruction, instructionBox);
+                }
+            };
+            instructionBox.addEventListener('click', handleInstructionTap);
+            instructionBox.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleInstructionTap();
+                }
+            });
+
+            // Storytime Speech Pacing toggle
+            document.getElementById('btn-speed').addEventListener('click', () => {
+                const mode = SpeechEngine.cyclePacing();
+                document.getElementById('speed-icon').textContent = mode.icon;
+                document.getElementById('speed-label').textContent = mode.label;
+                const speedBtn = document.getElementById('btn-speed');
+                speedBtn.title = mode.title;
+                speedBtn.setAttribute('aria-label', mode.title);
+
+                if (GameState.currentScreen === 'hub') {
+                    const hubScroll = document.getElementById('hub-scroll-area');
+                    if (hubScroll && hubScroll.scrollTop > 20) {
+                        hubScroll.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                    SpeechEngine.speak(
+                        document.getElementById('hub-instruction').textContent,
+                        document.getElementById('hub-banner')
+                    );
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    const textToRead = GameState.questionSolved ? q.successMsg : q.instruction;
+                    const targetEl = GameState.questionSolved
+                        ? document.getElementById('celebration-panel')
+                        : instructionBox;
+                    const playArea = document.getElementById('level-playarea');
+                    if (playArea) {
+                        if (!GameState.questionSolved && playArea.scrollTop > 20) {
+                            playArea.scrollTo({ top: 0, behavior: 'smooth' });
+                        } else if (GameState.questionSolved && targetEl) {
+                            const targetTop = Math.max(0, targetEl.offsetTop - Math.round(playArea.clientHeight * 0.25));
+                            playArea.scrollTo({ top: targetTop, behavior: 'smooth' });
+                        }
+                    }
+                    SpeechEngine.speak(textToRead, targetEl);
+                }
+            });
+
+            // Mobile scroll cue smooth scroll
+            document.getElementById('btn-scroll-cue').addEventListener('click', () => {
+                const playArea = document.getElementById('level-playarea');
+                const optionsEl = document.getElementById('level-options');
+                if (playArea && optionsEl) {
+                    playArea.scrollTo({ top: Math.max(0, optionsEl.offsetTop - 20), behavior: 'smooth' });
+                }
+            });
+
+            // Decoupled SFX & Background Music controls
+            document.getElementById('btn-sfx').addEventListener('click', () => SoundManager.toggleSfx());
+            document.getElementById('btn-music').addEventListener('click', () => SoundManager.toggleMusic());
+
+            // Global click SFX respecting data-silent-click="true"
+            document.body.addEventListener('click', e => {
+                const btn = e.target.closest('.game-btn');
+                if (!btn) return;
+                if (btn.dataset.silentClick === 'true' || btn.id === 'btn-sfx' || btn.id === 'btn-music') return;
+                SoundManager.playClick();
+            });
+
+            // Educator Notes Modal & Voice Selector (with WCAG background inert + focus restoration)
+            const educatorModal = document.getElementById('modal-educator');
+            const closeEducatorModal = () => {
+                SpeechEngine.stop();
+                ModalManager.close('modal-educator', 'educator-box', true);
+            };
+
+            document.getElementById('btn-educator').addEventListener('click', () => {
+                SpeechEngine.stop();
+                SpeechEngine.loadVoices();
+                ModalManager.open('modal-educator', 'educator-box', 'btn-close-educator');
+            });
+
+            document.getElementById('btn-close-educator').addEventListener('click', closeEducatorModal);
+            educatorModal.addEventListener('click', e => {
+                if (e.target === educatorModal) closeEducatorModal();
+            });
+
+            document.getElementById('voice-selector').addEventListener('change', e => {
+                const chosen = SpeechEngine.voices.find(v => v.voiceURI === e.target.value);
+                if (chosen) {
+                    SpeechEngine.selectedVoice = chosen;
+                    SpeechEngine.userLockedVoice = true;
+                }
+            });
+
+            document.getElementById('btn-test-voice').addEventListener('click', () => {
+                SpeechEngine.toggleSpeak(
+                    'Kia ora! Pīwakawaka says ka pai! Let us explore UN peace promises, High Seas parks, Te Mana Raraunga, and safe AI together!',
+                    document.getElementById('btn-test-voice')
+                );
+            });
+
+            // Toggleable Non-Polluting QA Unlock All & Custom Reset Confirmation Modal
+            document.getElementById('btn-qa-unlock').addEventListener('click', () => {
+                GameState.qaUnlockAll = !GameState.qaUnlockAll;
+                if (!GameState.qaUnlockAll) {
+                    GameState.qaMasteredConcepts.clear();
+                }
+                renderHub();
+            });
+
+            const resetModal = document.getElementById('modal-reset-confirm');
+            document.getElementById('btn-reset-progress').addEventListener('click', () => {
+                SpeechEngine.stop();
+                ModalManager.open('modal-reset-confirm', null, 'btn-cancel-reset');
+            });
+
+            document.getElementById('btn-cancel-reset').addEventListener('click', () => {
+                ModalManager.close('modal-reset-confirm', null, true);
+            });
+
+            resetModal.addEventListener('click', e => {
+                if (e.target === resetModal) ModalManager.close('modal-reset-confirm', null, true);
+            });
+
+            document.getElementById('btn-confirm-reset').addEventListener('click', () => {
+                ModalManager.close('modal-reset-confirm', null, true);
+                GameState.reset();
+                renderHub();
+            });
+
+            renderHub();
+            setActiveScreen('hub');
+        };
+    </script>
+</body>
+</html>
